@@ -1,0 +1,6 @@
+build/
+public/
+bin/
+widoco-*.jar
+__pycache__/
+.venv/
