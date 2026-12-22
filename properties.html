@@ -1,0 +1,816 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Properties Index &#8212; Neo Ontology</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=a95f357e85573c9b56d5" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d75fae25" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=5e03abd7" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=a95f357e85573c9b56d5"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5" />
+
+    <script src="_static/documentation_options.js?v=f2a433a1"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/design-tabs.js?v=f930bc37"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'properties';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="_static/toc-collapsible.js?v=608593b7"></script>
+    <link rel="author" title="About these documents" href="about.html" />
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Neo Ontology</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    About
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="neo.html">
+    Reference Index
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/emmo-repo/domain-neo" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://w3id.org/emmo/domain/neo" title="Ontology Homepage" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-globe fa-lg" aria-hidden="true"></i><span class="visually-hidden">Ontology Homepage</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://emmo-repo.github.io/domain-neo/widoco/index-en.html" title="WIDOCO Documentation" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-file-lines fa-lg" aria-hidden="true"></i><span class="visually-hidden">WIDOCO Documentation</span></a>
+        </li>
+</ul></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item">
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="about.html">
+    About
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="neo.html">
+    Reference Index
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/emmo-repo/domain-neo" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://w3id.org/emmo/domain/neo" title="Ontology Homepage" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-globe fa-lg" aria-hidden="true"></i><span class="visually-hidden">Ontology Homepage</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://emmo-repo.github.io/domain-neo/widoco/index-en.html" title="WIDOCO Documentation" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-solid fa-file-lines fa-lg" aria-hidden="true"></i><span class="visually-hidden">WIDOCO Documentation</span></a>
+        </li>
+</ul></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item">
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+        <div class="sidebar-primary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nuclear-energy-ontology">Nuclear Energy Ontology</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#annotation-properties">Annotation Properties</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#comment">comment</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#definition">definition</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#example">example</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#referenceinis">referenceINIS</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#referenceiso">referenceISO</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#referencenrc">referenceNRC</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#referencenssg">referenceNSSG</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#object-properties">Object Properties</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#canaccessin">CanAccessIn</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#iscontainedby">isContainedBy</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Properties Index</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="properties-index">
+<h1>Properties Index<a class="headerlink" href="#properties-index" title="Link to this heading">#</a></h1>
+<section id="nuclear-energy-ontology">
+<h2>Nuclear Energy Ontology<a class="headerlink" href="#nuclear-energy-ontology" title="Link to this heading">#</a></h2>
+<p>See <a class="reference internal" href="about.html"><span class="doc">Nuclear Energy Ontology</span></a> for the metadata of this ontology.</p>
+<section id="annotation-properties">
+<span id="nuclear-energy-ontology-annotation-properties"></span><h3>Annotation Properties<a class="headerlink" href="#annotation-properties" title="Link to this heading">#</a></h3>
+<div id="RR3uD2d7YfhHohfv2Nm6sX"></div>
+<div id="comment"></div><section id="comment">
+<h4>comment<a class="headerlink" href="#comment" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-annotation-property">Annotation property</span>
+<table class="element-table entity-annotation-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#RR3uD2d7YfhHohfv2Nm6sX' onclick="if(!document.getElementById('RR3uD2d7YfhHohfv2Nm6sX')){window.location.href='https://w3id.org/emmo/domain/neo#RR3uD2d7YfhHohfv2Nm6sX'; return false;}">https://w3id.org/emmo/domain/neo#RR3uD2d7YfhHohfv2Nm6sX</a></td>
+</tr>
+<tr>
+  <th class="element-table-annotations" colspan="2">Annotations</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+  <td class="element-table-value">comment</td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">definition</span></td>
+  <td class="element-table-value">Additional text aimed to explain the conceptual choices of the authors.</td>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#comment'>comment</a></td>
+</tr>
+</table>
+
+</table><div id="R8xx0dhbEh1tjGMDwNZfckV"></div>
+<div id="definition"></div></section>
+<section id="definition">
+<h4>definition<a class="headerlink" href="#definition" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-annotation-property">Annotation property</span>
+<table class="element-table entity-annotation-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#R8xx0dhbEh1tjGMDwNZfckV' onclick="if(!document.getElementById('R8xx0dhbEh1tjGMDwNZfckV')){window.location.href='https://w3id.org/emmo/domain/neo#R8xx0dhbEh1tjGMDwNZfckV'; return false;}">https://w3id.org/emmo/domain/neo#R8xx0dhbEh1tjGMDwNZfckV</a></td>
+</tr>
+<tr>
+  <th class="element-table-annotations" colspan="2">Annotations</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+  <td class="element-table-value">definition</td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">definition</span></td>
+  <td class="element-table-value">A short explanation aimed to guide the reader towards the intended interpretation of the ontological concept.</td>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#comment'>comment</a></td>
+</tr>
+</table>
+
+</table><div id="R9Q7fCgWnAkzqnVMtRJ4WDv"></div>
+<div id="example"></div></section>
+<section id="example">
+<h4>example<a class="headerlink" href="#example" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-annotation-property">Annotation property</span>
+<table class="element-table entity-annotation-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#R9Q7fCgWnAkzqnVMtRJ4WDv' onclick="if(!document.getElementById('R9Q7fCgWnAkzqnVMtRJ4WDv')){window.location.href='https://w3id.org/emmo/domain/neo#R9Q7fCgWnAkzqnVMtRJ4WDv'; return false;}">https://w3id.org/emmo/domain/neo#R9Q7fCgWnAkzqnVMtRJ4WDv</a></td>
+</tr>
+<tr>
+  <th class="element-table-annotations" colspan="2">Annotations</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+  <td class="element-table-value">example</td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">definition</span></td>
+  <td class="element-table-value">A reference to real entities aimed to explain the intended interpretation for the ontological concept.</td>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#comment'>comment</a></td>
+</tr>
+</table>
+
+</table><div id="referenceINIS"></div>
+<div id="None"></div></section>
+<section id="referenceinis">
+<h4>referenceINIS<a class="headerlink" href="#referenceinis" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-annotation-property">Annotation property</span>
+<table class="element-table entity-annotation-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#referenceINIS' onclick="if(!document.getElementById('referenceINIS')){window.location.href='https://w3id.org/emmo/domain/neo#referenceINIS'; return false;}">https://w3id.org/emmo/domain/neo#referenceINIS</a></td>
+</tr>
+<tr>
+  <th class="element-table-annotations" colspan="2">Annotations</th>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+</tr>
+</table>
+
+</table><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Reference to the IAEA INIS Thesaurus term.</p>
+</div>
+<div id="referenceISO"></div></section>
+<section id="referenceiso">
+<h4>referenceISO<a class="headerlink" href="#referenceiso" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-annotation-property">Annotation property</span>
+<table class="element-table entity-annotation-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#referenceISO' onclick="if(!document.getElementById('referenceISO')){window.location.href='https://w3id.org/emmo/domain/neo#referenceISO'; return false;}">https://w3id.org/emmo/domain/neo#referenceISO</a></td>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">Range</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#anyURI'>xsd:anyURI</a></td>
+</tr>
+</table>
+
+</table><div id="referenceNRC"></div></section>
+<section id="referencenrc">
+<h4>referenceNRC<a class="headerlink" href="#referencenrc" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-annotation-property">Annotation property</span>
+<table class="element-table entity-annotation-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#referenceNRC' onclick="if(!document.getElementById('referenceNRC')){window.location.href='https://w3id.org/emmo/domain/neo#referenceNRC'; return false;}">https://w3id.org/emmo/domain/neo#referenceNRC</a></td>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">Range</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#anyURI'>xsd:anyURI</a></td>
+</tr>
+</table>
+
+</table><div id="referenceNSSG"></div></section>
+<section id="referencenssg">
+<h4>referenceNSSG<a class="headerlink" href="#referencenssg" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-annotation-property">Annotation property</span>
+<table class="element-table entity-annotation-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#referenceNSSG' onclick="if(!document.getElementById('referenceNSSG')){window.location.href='https://w3id.org/emmo/domain/neo#referenceNSSG'; return false;}">https://w3id.org/emmo/domain/neo#referenceNSSG</a></td>
+</tr>
+<tr>
+  <th class="element-table-annotations" colspan="2">Annotations</th>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">Range</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#anyURI'>xsd:anyURI</a></td>
+</tr>
+</table>
+
+</table><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Reference to IAEA Nuclear Safety and Security Glossary term IRI.</p>
+</div>
+</section>
+</section>
+<section id="object-properties">
+<span id="nuclear-energy-ontology-object-properties"></span><h3>Object Properties<a class="headerlink" href="#object-properties" title="Link to this heading">#</a></h3>
+<div id="RBbSkE1mWA7Oq2RnEiKiOzM"></div>
+<div id="CanAccessIn"></div><section id="canaccessin">
+<h4>CanAccessIn<a class="headerlink" href="#canaccessin" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-object-property">Object property</span>
+<table class="element-table entity-object-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#RBbSkE1mWA7Oq2RnEiKiOzM' onclick="if(!document.getElementById('RBbSkE1mWA7Oq2RnEiKiOzM')){window.location.href='https://w3id.org/emmo/domain/neo#RBbSkE1mWA7Oq2RnEiKiOzM'; return false;}">https://w3id.org/emmo/domain/neo#RBbSkE1mWA7Oq2RnEiKiOzM</a></td>
+</tr>
+<tr>
+  <th class="element-table-annotations" colspan="2">Annotations</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+  <td class="element-table-value">CanAccessIn</td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">definition</span></td>
+  <td class="element-table-value">It relates the Nuclear Power Plant Workers to the place where they can enter, following safety requirements</td>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='http://www.w3.org/2002/07/owl#topObjectProperty'>topObjectProperty</a></td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+  <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDZtzLsQmngV2BtJvmS5pbg'>NuclearPlantWorker</a></td>
+</tr>
+</table>
+
+</table><div id="RB4rNlczhggIx7lqdEK2d9c"></div>
+<div id="isContainedBy"></div></section>
+<section id="iscontainedby">
+<h4>isContainedBy<a class="headerlink" href="#iscontainedby" title="Link to this heading">#</a></h4>
+<span class="entity-badge entity-object-property">Object property</span>
+<table class="element-table entity-object-property">
+<tr>
+  <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+  <td class="element-table-value"><a href='#RB4rNlczhggIx7lqdEK2d9c' onclick="if(!document.getElementById('RB4rNlczhggIx7lqdEK2d9c')){window.location.href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'; return false;}">https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c</a></td>
+</tr>
+<tr>
+  <th class="element-table-annotations" colspan="2">Annotations</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+  <td class="element-table-value">isContainedBy</td>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">definition</span></td>
+  <td class="element-table-value">The spatial relation  between an entity and another the entity that contains it.</td>
+</tr>
+<tr>
+  <th class="element-table-formal-description" colspan="2">Formal description</th>
+</tr>
+<tr>
+  <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+  <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo/0.0.7/elite#isConstituentOf'>isConstituentOf</a></td>
+</tr>
+</table>
+
+</table><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Defines the position of an object in a Nuclear Power Plant.</p>
+</div>
+</section>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div class="sidebar-secondary-item">
+  <div class="sidebar-secondary-item__title">Reference Indices</div>
+  <ul class="bd-sidenav">
+      <li><a href="about.html">About</a></li>
+      <li><a href="neo.html">Reference Index</a></li>
+      <li><a href="#">Properties Index</a></li>
+      <li><a href="fukushima.html">Fukushima Daiichi Accident</a></li>
+  </ul>
+</div></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=a95f357e85573c9b56d5"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=a95f357e85573c9b56d5"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright https://creativecommons.org/licenses/by/4.0/legalcode.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+    <div class="footer-items__center">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.0.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.19.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

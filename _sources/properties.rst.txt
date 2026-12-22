@@ -1,0 +1,389 @@
+:orphan:
+
+
+================
+Properties Index
+================
+
+
+
+Nuclear Energy Ontology
+=======================
+
+
+See :doc:`about` for the metadata of this ontology.
+
+
+
+.. _nuclear-energy-ontology-annotation-properties:
+
+Annotation Properties
+---------------------
+
+.. raw:: html
+
+   <div id="RR3uD2d7YfhHohfv2Nm6sX"></div>
+   <div id="comment"></div>
+
+comment
+^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RR3uD2d7YfhHohfv2Nm6sX' onclick="if(!document.getElementById('RR3uD2d7YfhHohfv2Nm6sX')){window.location.href='https://w3id.org/emmo/domain/neo#RR3uD2d7YfhHohfv2Nm6sX'; return false;}">https://w3id.org/emmo/domain/neo#RR3uD2d7YfhHohfv2Nm6sX</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">comment</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">definition</span></td>
+    <td class="element-table-value">Additional text aimed to explain the conceptual choices of the authors.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#comment'>comment</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R8xx0dhbEh1tjGMDwNZfckV"></div>
+   <div id="definition"></div>
+
+definition
+^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8xx0dhbEh1tjGMDwNZfckV' onclick="if(!document.getElementById('R8xx0dhbEh1tjGMDwNZfckV')){window.location.href='https://w3id.org/emmo/domain/neo#R8xx0dhbEh1tjGMDwNZfckV'; return false;}">https://w3id.org/emmo/domain/neo#R8xx0dhbEh1tjGMDwNZfckV</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">definition</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">definition</span></td>
+    <td class="element-table-value">A short explanation aimed to guide the reader towards the intended interpretation of the ontological concept.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#comment'>comment</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R9Q7fCgWnAkzqnVMtRJ4WDv"></div>
+   <div id="example"></div>
+
+example
+^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9Q7fCgWnAkzqnVMtRJ4WDv' onclick="if(!document.getElementById('R9Q7fCgWnAkzqnVMtRJ4WDv')){window.location.href='https://w3id.org/emmo/domain/neo#R9Q7fCgWnAkzqnVMtRJ4WDv'; return false;}">https://w3id.org/emmo/domain/neo#R9Q7fCgWnAkzqnVMtRJ4WDv</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">example</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">definition</span></td>
+    <td class="element-table-value">A reference to real entities aimed to explain the intended interpretation for the ontological concept.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#comment'>comment</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="referenceINIS"></div>
+   <div id="None"></div>
+
+referenceINIS
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#referenceINIS' onclick="if(!document.getElementById('referenceINIS')){window.location.href='https://w3id.org/emmo/domain/neo#referenceINIS'; return false;}">https://w3id.org/emmo/domain/neo#referenceINIS</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+.. note::
+
+
+   Reference to the IAEA INIS Thesaurus term.
+
+
+
+.. raw:: html
+
+   <div id="referenceISO"></div>
+
+
+referenceISO
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#referenceISO' onclick="if(!document.getElementById('referenceISO')){window.location.href='https://w3id.org/emmo/domain/neo#referenceISO'; return false;}">https://w3id.org/emmo/domain/neo#referenceISO</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#anyURI'>xsd:anyURI</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="referenceNRC"></div>
+
+
+referenceNRC
+^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#referenceNRC' onclick="if(!document.getElementById('referenceNRC')){window.location.href='https://w3id.org/emmo/domain/neo#referenceNRC'; return false;}">https://w3id.org/emmo/domain/neo#referenceNRC</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#anyURI'>xsd:anyURI</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="referenceNSSG"></div>
+
+
+referenceNSSG
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-annotation-property">Annotation property</span>
+  <table class="element-table entity-annotation-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#referenceNSSG' onclick="if(!document.getElementById('referenceNSSG')){window.location.href='https://w3id.org/emmo/domain/neo#referenceNSSG'; return false;}">https://w3id.org/emmo/domain/neo#referenceNSSG</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#AnnotationProperty'>AnnotationProperty</a>, <a href='http://www.w3.org/2000/01/rdf-schema#seeAlso'>seeAlso</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Range</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2001/XMLSchema#anyURI'>xsd:anyURI</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+.. note::
+
+
+   Reference to IAEA Nuclear Safety and Security Glossary term IRI.
+
+
+
+
+.. _nuclear-energy-ontology-object-properties:
+
+Object Properties
+-----------------
+
+.. raw:: html
+
+   <div id="RBbSkE1mWA7Oq2RnEiKiOzM"></div>
+   <div id="CanAccessIn"></div>
+
+CanAccessIn
+^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBbSkE1mWA7Oq2RnEiKiOzM' onclick="if(!document.getElementById('RBbSkE1mWA7Oq2RnEiKiOzM')){window.location.href='https://w3id.org/emmo/domain/neo#RBbSkE1mWA7Oq2RnEiKiOzM'; return false;}">https://w3id.org/emmo/domain/neo#RBbSkE1mWA7Oq2RnEiKiOzM</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CanAccessIn</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">definition</span></td>
+    <td class="element-table-value">It relates the Nuclear Power Plant Workers to the place where they can enter, following safety requirements</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='http://www.w3.org/2002/07/owl#topObjectProperty'>topObjectProperty</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Domain</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDZtzLsQmngV2BtJvmS5pbg'>NuclearPlantWorker</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RB4rNlczhggIx7lqdEK2d9c"></div>
+   <div id="isContainedBy"></div>
+
+isContainedBy
+^^^^^^^^^^^^^
+
+.. raw:: html
+
+  <span class="entity-badge entity-object-property">Object property</span>
+  <table class="element-table entity-object-property">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RB4rNlczhggIx7lqdEK2d9c' onclick="if(!document.getElementById('RB4rNlczhggIx7lqdEK2d9c')){window.location.href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'; return false;}">https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">isContainedBy</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">definition</span></td>
+    <td class="element-table-value">The spatial relation  between an entity and another the entity that contains it.</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">subPropertyOf</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#ObjectProperty'>ObjectProperty</a>, <a href='https://w3id.org/emmo/0.0.7/elite#isConstituentOf'>isConstituentOf</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+.. note::
+
+
+   Defines the position of an object in a Nuclear Power Plant.
+
+

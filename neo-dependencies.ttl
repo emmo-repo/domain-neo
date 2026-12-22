@@ -1,0 +1,695 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix emmo: <https://w3id.org/emmo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:abstract a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+dcterms:creator a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+dcterms:license a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+dcterms:publisher a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+dcterms:title a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+skos:exactMatch a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+skos:example a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+skos:prefLabel a owl:AnnotationProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+<https://w3id.org/emmo/domain/neo/dependencies> a owl:Ontology ;
+    owl:versionIRI <https://w3id.org/emmo/domain/neo/0.0.1/dependencies> .
+
+<https://w3id.org/emmo/elite#dataValue> a owl:DatatypeProperty ;
+    rdfs:comment "Relates a data individual (e.g., a property) to its specific data value."@en,
+        "This data property is used when the user wants to declare a physical quantity (e.g., temperature) as individual, so that he can relate it to other individuals. Generally a physical quantity is not only a value, but also possesses a reference unit (see elite:referenceUnit) and is linked to an obsreved entity through semiotic object property.."@en ;
+    rdfs:domain <https://w3id.org/emmo/hume#Data> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> .
+
+<https://w3id.org/emmo/elite#referenceUnit> a owl:DatatypeProperty ;
+    rdfs:comment """A simple alternative to more sofisticated ontological apporaches to measurement units, where a user can provide a string with the reference unit for a particular physical property data individual without strict syntactic constraints.
+Units must be written according to section 5.2 SI Brochure rules: https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf/fcf090b2-04e6-88cc-1149-c3e029ad8232"""@en ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf owl:topDataProperty ;
+    skos:example "kg/m s"^^xsd:string .
+
+<https://w3id.org/emmo/hume#Agency> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Whole> ;
+    skos:exactMatch emmo:EMMO_a49c2441_1e54_43f0_a1cf_2f553a23ac34 .
+
+<https://w3id.org/emmo/hume#Agent> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Object>,
+        <https://w3id.org/emmo/hume#Role> ;
+    skos:exactMatch emmo:EMMO_2480b72b_db8d_460f_9a5f_c2912f979046 .
+
+<https://w3id.org/emmo/hume#AnalogData> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#DataByDiscretness> ;
+    skos:exactMatch emmo:EMMO_0d1c0018_42e2_4506_bc3d_f53c117c1ad3 .
+
+<https://w3id.org/emmo/hume#ArrayData> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#DiscreteData> ;
+    skos:exactMatch emmo:EMMO_9e49caad_b29e_4cf1_9be4_80419fd1e45c .
+
+<https://w3id.org/emmo/hume#Characterisation> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Measurement> .
+
+<https://w3id.org/emmo/hume#Description> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Sign> ;
+    skos:exactMatch emmo:EMMO_35d4c439_fcb6_4399_a855_a89a207b41e9 .
+
+<https://w3id.org/emmo/hume#Device> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Object> .
+
+<https://w3id.org/emmo/hume#Gas> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Fluid> ;
+    skos:exactMatch emmo:EMMO_04f2a2d5_e799_4692_a654_420e76f5acc1 .
+
+<https://w3id.org/emmo/hume#JSONData> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#DiscreteData> .
+
+<https://w3id.org/emmo/hume#Liquid> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#CondensedMatter>,
+        <https://w3id.org/emmo/hume#Fluid> ;
+    skos:exactMatch emmo:EMMO_7509da43_56b1_4d7f_887a_65d1663df4ba .
+
+<https://w3id.org/emmo/hume#Material> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Substance> ;
+    skos:exactMatch emmo:EMMO_4207e895_8b83_4318_996a_72cfb32acd94 .
+
+<https://w3id.org/emmo/hume#Measurer> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Interpreter> .
+
+<https://w3id.org/emmo/hume#MesoscopicSubstance> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Substance> ;
+    skos:exactMatch emmo:EMMO_660a4964_0333_4663_bc66_e93ef59b0679 .
+
+<https://w3id.org/emmo/hume#PhysicalParticle> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#PhysicalObject> ;
+    skos:exactMatch emmo:EMMO_a15cea10_9946_4d2b_95c5_cfc333fd2abb .
+
+<https://w3id.org/emmo/hume#PhysicalPhenomenon> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#PhysicalEntity> ;
+    skos:exactMatch emmo:EMMO_5cc4e111_3eb1_44a3_9369_5af3846cf605 .
+
+<https://w3id.org/emmo/hume#Plasma> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Fluid> ;
+    skos:exactMatch emmo:EMMO_4c21fb86_fdcf_444e_b498_86fe656295af .
+
+<https://w3id.org/emmo/hume#Sample> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Referent> .
+
+<https://w3id.org/emmo/hume#Solid> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#CondensedMatter> ;
+    skos:exactMatch emmo:EMMO_a2b006f2_bbfd_4dba_bcaa_3fca20cd6be1 .
+
+<https://w3id.org/emmo/hume#Suspension> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#StateOfMatter> ;
+    skos:exactMatch emmo:EMMO_4a464c8d_8895_44a8_a628_aed13509f1bd .
+
+<https://w3id.org/emmo/hume#affects> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isAffectedBy> .
+
+<https://w3id.org/emmo/hume#coexistsWith> a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isCauseOf>,
+        <https://w3id.org/emmo/hume#isCausedBy> ;
+    skos:exactMatch emmo:EMMO_54d0d0f4_d9fa_4179_a9b5_4110c49dafff .
+
+<https://w3id.org/emmo/hume#contributesTo> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isContributedBy> .
+
+<https://w3id.org/emmo/hume#hasBehaviour> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isBehaviourOf> .
+
+<https://w3id.org/emmo/hume#hasComponent> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#System> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Component> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasConstituent> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isComponentOf> ;
+    skos:exactMatch emmo:EMMO_3c7f239f_e833_4a2b_98a1_c88831770c1b .
+
+<https://w3id.org/emmo/hume#hasConstitutiveProcess> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isConstitutiveProcessOf> .
+
+<https://w3id.org/emmo/hume#hasDatum> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#DataSet> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Datum> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isDatumOf> .
+
+<https://w3id.org/emmo/hume#hasDescription> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isRepresentedBy> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isDescriptionOf> ;
+    skos:exactMatch emmo:EMMO_c58c799e_cc6c_4310_a3f1_78da70705b2a .
+
+<https://w3id.org/emmo/hume#hasInput> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isInputOf> .
+
+<https://w3id.org/emmo/hume#hasInterpreter> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Semiosis> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Interpreter> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#semioticOvercross> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isInterpreterFor> .
+
+<https://w3id.org/emmo/hume#hasOutput> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isOutputOf> .
+
+<https://w3id.org/emmo/hume#hasParticipant> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isParticipantOf> .
+
+<https://w3id.org/emmo/hume#hasProperty> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Property> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isRepresentedBy> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isPropertyOf> ;
+    skos:exactMatch emmo:EMMO_e1097637_70d2_4895_973f_2396f04fa204 .
+
+<https://w3id.org/emmo/hume#hasReferent> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Semiosis> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#semioticOvercross> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isReferentFor> .
+
+<https://w3id.org/emmo/hume#hasSign> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Semiosis> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#semioticOvercross> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isSignFor> .
+
+<https://w3id.org/emmo/hume#hasStage> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isStageOf> .
+
+<https://w3id.org/emmo/hume#hasStatus> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isStatusOf> .
+
+<https://w3id.org/emmo/hume#hasSubObject> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isSubObjectOf> .
+
+<https://w3id.org/emmo/hume#hasSubProcess> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isSubProcessOf> .
+
+<https://w3id.org/emmo/hume#interprets> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Interpreter> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isSemioticallyRelatedTo> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isInterpretedBy> ;
+    skos:exactMatch emmo:EMMO_cd9a3a58_dabc_4c46_9ea4_03ca000b2022 .
+
+<https://w3id.org/emmo/hume#isAfter> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isCausedBy> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isBefore> ;
+    skos:exactMatch emmo:EMMO_2a28c0dd_89b1_47ac_b81f_fccc56f39617 .
+
+<https://w3id.org/emmo/hume#isInterpretationAccordingTo> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Interpreter> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isSemioticallyRelatedTo> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#providesInterpretation> ;
+    skos:exactMatch emmo:EMMO_0ed18c6b_8289_44fd_a7d7_c15a8786cdc0 .
+
+<https://w3id.org/emmo/hume#isJoinedBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#joins> .
+
+<https://w3id.org/emmo/hume#isLeftBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#leaves> .
+
+<https://w3id.org/emmo/hume#isPartakenBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#partakesIn> .
+
+<https://w3id.org/emmo/hume#isParticipatedBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#participatesTo> .
+
+<https://w3id.org/emmo/hume#ContinuumSubstance> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Substance> ;
+    skos:exactMatch emmo:EMMO_8b0923ab_b500_477b_9ce9_8b3a3e4dc4f2 .
+
+<https://w3id.org/emmo/hume#DataSet> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#DataByStructure> ;
+    skos:exactMatch emmo:EMMO_194e367c_9783_4bf5_96d0_9ad597d48d9a .
+
+<https://w3id.org/emmo/hume#Datum> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#DataByStructure> ;
+    skos:exactMatch emmo:EMMO_50d6236a_7667_4883_8ae1_9bb5d190423a .
+
+<https://w3id.org/emmo/hume#Measurement> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Semiosis> .
+
+<https://w3id.org/emmo/hume#hasConstituent> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasProperPart> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isConstituentOf> .
+
+<https://w3id.org/emmo/hume#isAffectedBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#isBefore> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isCauseOf> ;
+    skos:exactMatch emmo:EMMO_ebc9e62c_5dc4_44db_9060_7923740bdf78 .
+
+<https://w3id.org/emmo/hume#isBehaviourOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#isComponentOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Component> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#System> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isConstituentOf> .
+
+<https://w3id.org/emmo/hume#isConstitutiveProcessOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#isContributedBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#isDatumOf> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isPartOf> .
+
+<https://w3id.org/emmo/hume#isDescriptionOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#standsFor> ;
+    skos:exactMatch emmo:EMMO_f702bad4_fc77_41f0_a26d_79f6444fd4f3 .
+
+<https://w3id.org/emmo/hume#isInputOf> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#isInterpretedBy> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Interpreter> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isSemioticallyRelatedTo> ;
+    skos:exactMatch emmo:EMMO_4832e353_6a2d_4deb_9a5b_96989afaff2d .
+
+<https://w3id.org/emmo/hume#isInterpreterFor> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Interpreter> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Semiosis> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#semioticOvercrossedBy> .
+
+<https://w3id.org/emmo/hume#isOutputOf> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#isParticipantOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#isPropertyOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Property> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#standsFor> ;
+    skos:exactMatch emmo:EMMO_b3ddad94_ef7e_4b97_8329_9e7c788dd94d .
+
+<https://w3id.org/emmo/hume#isReferentFor> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Semiosis> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#semioticOvercrossedBy> .
+
+<https://w3id.org/emmo/hume#isSignFor> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Semiosis> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#semioticOvercrossedBy> .
+
+<https://w3id.org/emmo/hume#isStageOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#isStatusOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#isSubObjectOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#isSubProcessOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Process> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#joins> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#leaves> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#partakesIn> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#participatesTo> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Process> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#properOverlaps> .
+
+<https://w3id.org/emmo/hume#providesInterpretation> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Interpreter> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isSemioticallyRelatedTo> ;
+    skos:exactMatch emmo:EMMO_f2fc1ce9_cc3b_4eb5_a112_3c85d1b1374a .
+
+<https://w3id.org/emmo/hume#Component> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Object>,
+        <https://w3id.org/emmo/hume#Role> ;
+    skos:exactMatch emmo:EMMO_f76884f7_964e_488e_9bb7_1b2453e9e817 .
+
+<https://w3id.org/emmo/hume#CondensedMatter> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#StateOfMatter> ;
+    skos:exactMatch emmo:EMMO_220b7201_d277_4dca_bf6a_5a5e2c4062dd .
+
+<https://w3id.org/emmo/hume#DataByDiscretness> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Data> ;
+    skos:exactMatch <https://w3id.org.org/emmo#EMMO_c66ad523_3937_485e_91bb_ad488ddb373f> .
+
+<https://w3id.org/emmo/hume#DataByStructure> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Data> ;
+    skos:exactMatch <https://w3id.org.org/emmo#EMMO_1a40459e_10d8_49b3_bb8c_c3595fb1d0bb> .
+
+<https://w3id.org/emmo/hume#DiscreteData> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#DataByDiscretness> ;
+    skos:exactMatch emmo:EMMO_be8592a7_68d1_4a06_ad23_82f2b56ef926 .
+
+<https://w3id.org/emmo/hume#Holistic> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    skos:exactMatch emmo:EMMO_0277f24a_ea7f_4917_81b7_fb0406c8fc62 .
+
+<https://w3id.org/emmo/hume#Persistence> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    skos:exactMatch emmo:EMMO_e04884d9_eda6_487e_93d5_7722d7eda96b .
+
+<https://w3id.org/emmo/hume#PhysicalEntity> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    skos:exactMatch emmo:EMMO_c5ddfdba_c074_4aa4_ad6b_1ac4942d300d .
+
+<https://w3id.org/emmo/hume#PhysicalObject> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#PhysicalEntity> ;
+    skos:exactMatch emmo:EMMO_38b579de_4331_40e0_803d_09efa298e726 .
+
+<https://w3id.org/emmo/hume#Property> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Sign> ;
+    skos:exactMatch emmo:EMMO_b7bcff25_ffc3_474e_9ab5_01b1664bd4ba .
+
+<https://w3id.org/emmo/hume#Role> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Holistic> ;
+    skos:exactMatch emmo:EMMO_4f226cf3_6d02_4d35_8566_a9e641bc6ff3 .
+
+<https://w3id.org/emmo/hume#System> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Object>,
+        <https://w3id.org/emmo/hume#Whole> ;
+    skos:exactMatch emmo:EMMO_65a007dc_2550_46b0_b394_3346c67fbb69 .
+
+<https://w3id.org/emmo/hume#Whole> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Holistic> ;
+    skos:exactMatch emmo:EMMO_1efe8b96_e006_4a33_bc9a_421406cbb9f0 .
+
+<https://w3id.org/emmo/hume#hasPart> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#overlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isPartOf> ;
+    skos:exactMatch emmo:EMMO_17e27c22_37e1_468c_9dd7_95e137f73e7f .
+
+<https://w3id.org/emmo/hume#isCauseOf> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf owl:topObjectProperty ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isCausedBy> ;
+    skos:exactMatch emmo:EMMO_d67ee67e_4fac_4676_82c9_aec361dba698 .
+
+<https://w3id.org/emmo/hume#isConstituentOf> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Object> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Object> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isProperPartOf> .
+
+<https://w3id.org/emmo/hume#isRepresentedBy> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isSemioticallyRelatedTo> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#standsFor> ;
+    skos:exactMatch emmo:EMMO_60577dea_9019_4537_ac41_80b0fb563d41 .
+
+<https://w3id.org/emmo/hume#Data> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    skos:exactMatch emmo:EMMO_3e7add3d_e6ed_489a_a796_8e31fef9b490 .
+
+<https://w3id.org/emmo/hume#Fluid> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#StateOfMatter> ;
+    skos:exactMatch emmo:EMMO_87ac88ff_8379_4f5a_8c7b_424a8fff1ee8 .
+
+<https://w3id.org/emmo/hume#StateOfMatter> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#ContinuumSubstance> ;
+    skos:exactMatch emmo:EMMO_b9695e87_8261_412e_83cd_a86459426a28 .
+
+<https://w3id.org/emmo/hume#Substance> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#PhysicalObject> ;
+    skos:exactMatch emmo:EMMO_bc37743c_37c4_4ec7_9d58_d1aae5567352 .
+
+<https://w3id.org/emmo/hume#isCausedBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf owl:topObjectProperty ;
+    skos:exactMatch emmo:EMMO_6735d3ff_67f8_43b5_b5b0_240fbfab4517 .
+
+<https://w3id.org/emmo/hume#isOvercrossedBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#overlaps> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#overcrosses> ;
+    skos:exactMatch emmo:EMMO_e4f66254_7312_4de5_a86a_6e0808baaaab .
+
+<https://w3id.org/emmo/hume#isPartOf> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#overlaps> ;
+    skos:exactMatch emmo:EMMO_a8bd7094_6b40_47af_b1f4_a69d81a3afbd .
+
+<https://w3id.org/emmo/hume#semioticOvercross> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isSemioticallyRelatedTo>,
+        <https://w3id.org/emmo/hume#overcrosses> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#semioticOvercrossedBy> .
+
+<https://w3id.org/emmo/hume#standsFor> a owl:ObjectProperty ;
+    rdfs:domain <https://w3id.org/emmo/hume#Sign> ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:range <https://w3id.org/emmo/hume#Referent> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isSemioticallyRelatedTo> ;
+    skos:exactMatch emmo:EMMO_82a96de2_41aa_4bf7_b7ac_de1373d50160 .
+
+<https://w3id.org/emmo/hume#Semiotics> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    skos:exactMatch emmo:EMMO_8bb6b688_812a_4cb9_b76c_d5a058928719 .
+
+<https://w3id.org/emmo/hume#overcrosses> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#overlaps> ;
+    skos:exactMatch emmo:EMMO_9cb984ca_48ad_4864_b09e_50d3fff19420 .
+
+<https://w3id.org/emmo/hume#overlaps> a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf owl:topObjectProperty ;
+    skos:exactMatch emmo:EMMO_d893d373_b579_4867_841e_1c2b31a8d2c6 .
+
+<https://w3id.org/emmo/hume#semioticOvercrossedBy> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isOvercrossedBy>,
+        <https://w3id.org/emmo/hume#isSemioticallyRelatedTo> .
+
+<https://w3id.org/emmo/hume#Interpreter> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Semiotics> .
+
+<https://w3id.org/emmo/hume#Semiosis> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Process>,
+        <https://w3id.org/emmo/hume#Semiotics> .
+
+<https://w3id.org/emmo/hume#hasProperPart> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#hasPart>,
+        <https://w3id.org/emmo/hume#overcrosses> ;
+    owl:inverseOf <https://w3id.org/emmo/hume#isProperPartOf> ;
+    skos:exactMatch emmo:EMMO_9380ab64_0363_4804_b13f_3a8a94119a76 .
+
+<https://w3id.org/emmo/hume#isSemioticallyRelatedTo> a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf owl:topObjectProperty ;
+    skos:exactMatch emmo:EMMO_2337e25c_3c60_43fc_a8f9_b11a3f974291 .
+
+<https://w3id.org/emmo/hume#isProperPartOf> a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isOvercrossedBy>,
+        <https://w3id.org/emmo/hume#isPartOf> ;
+    skos:exactMatch emmo:EMMO_559ab98c_1c7d_4794_996c_8c1d8d56381c .
+
+<https://w3id.org/emmo/hume#Sign> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Semiotics> .
+
+<https://w3id.org/emmo/hume#Referent> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Semiotics> .
+
+<https://w3id.org/emmo/hume#properOverlaps> a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subPropertyOf <https://w3id.org/emmo/hume#isOvercrossedBy>,
+        <https://w3id.org/emmo/hume#overcrosses> ;
+    skos:exactMatch emmo:EMMO_b3c8ba10_6bee_45e7_9416_e9019aa9f023 .
+
+<https://w3id.org/emmo/hume#Process> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Persistence> ;
+    skos:exactMatch emmo:EMMO_43e9a05d_98af_41b4_92f6_00f79a09bfce .
+
+<https://w3id.org/emmo/hume#Object> a owl:Class ;
+    rdfs:isDefinedBy <https://w3id.org/emmo/elite/elite/> ;
+    rdfs:subClassOf <https://w3id.org/emmo/hume#Persistence> ;
+    skos:exactMatch emmo:EMMO_90ae56e4_d197_49b6_be1a_0049e4756606 .
+

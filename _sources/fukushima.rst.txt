@@ -1,0 +1,2765 @@
+:orphan:
+
+
+==========================
+Fukushima Daiichi Accident
+==========================
+
+
+
+Fukushima
+=========
+
+
+:IRI: `https://w3id.org/emmo/domain/neo/fukushima <https://w3id.org/emmo/domain/neo/fukushima>`__
+
+
+
+.. _fukushima-individuals:
+
+Individuals
+-----------
+
+
+Individuals of class `ContainmentBuilding <https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RUsOGEERLNgPu3mgta5Sm1"></div>
+   <div id="reactorBuilding_unit1"></div>
+
+reactorBuilding_unit1
+"""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RUsOGEERLNgPu3mgta5Sm1' onclick="if(!document.getElementById('RUsOGEERLNgPu3mgta5Sm1')){window.location.href='https://w3id.org/emmo/domain/neo#RUsOGEERLNgPu3mgta5Sm1'; return false;}">https://w3id.org/emmo/domain/neo#RUsOGEERLNgPu3mgta5Sm1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">reactorBuilding_unit1</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr'>ContainmentBuilding</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RCGk9WIE1u7wKk5PswM0eOU"></div>
+   <div id="reactorBuilding_unit3"></div>
+
+reactorBuilding_unit3
+"""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RCGk9WIE1u7wKk5PswM0eOU' onclick="if(!document.getElementById('RCGk9WIE1u7wKk5PswM0eOU')){window.location.href='https://w3id.org/emmo/domain/neo#RCGk9WIE1u7wKk5PswM0eOU'; return false;}">https://w3id.org/emmo/domain/neo#RCGk9WIE1u7wKk5PswM0eOU</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">reactorBuilding_unit3</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr'>ContainmentBuilding</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RDQ6WRHz0rKpRxnQ9WLdTh9"></div>
+   <div id="reactorBuilding_unit4"></div>
+
+reactorBuilding_unit4
+"""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RDQ6WRHz0rKpRxnQ9WLdTh9' onclick="if(!document.getElementById('RDQ6WRHz0rKpRxnQ9WLdTh9')){window.location.href='https://w3id.org/emmo/domain/neo#RDQ6WRHz0rKpRxnQ9WLdTh9'; return false;}">https://w3id.org/emmo/domain/neo#RDQ6WRHz0rKpRxnQ9WLdTh9</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">reactorBuilding_unit4</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr'>ContainmentBuilding</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `ControlRodInsertion <https://w3id.org/emmo/domain/neo#RBwST6x27zdyWBgBunjc2Q9>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R7RYQTRTJpydcZySPvfj97U"></div>
+   <div id="CRInsertion_Unit1"></div>
+
+CRInsertion_Unit1
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7RYQTRTJpydcZySPvfj97U' onclick="if(!document.getElementById('R7RYQTRTJpydcZySPvfj97U')){window.location.href='https://w3id.org/emmo/domain/neo#R7RYQTRTJpydcZySPvfj97U'; return false;}">https://w3id.org/emmo/domain/neo#R7RYQTRTJpydcZySPvfj97U</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CRInsertion_Unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">follows</span></td>
+    <td class="element-table-value"><a href='#RBHjDlLwaPMxKKtjq16Lw1c' onclick="if(!document.getElementById('RBHjDlLwaPMxKKtjq16Lw1c')){window.location.href='https://w3id.org/emmo/domain/neo#RBHjDlLwaPMxKKtjq16Lw1c'; return false;}">tohokuEarthquake</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7RRzaczCz4wVsf2ZSE3cz5' onclick="if(!document.getElementById('R7RRzaczCz4wVsf2ZSE3cz5')){window.location.href='https://w3id.org/emmo/domain/neo#R7RRzaczCz4wVsf2ZSE3cz5'; return false;}">lossOfOffSitePower_Fukushima</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RBwST6x27zdyWBgBunjc2Q9'>ControlRodInsertion</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R56puCaUpuR7eQFm7rEWOv"></div>
+   <div id="CRInsertion_Unit2"></div>
+
+CRInsertion_Unit2
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R56puCaUpuR7eQFm7rEWOv' onclick="if(!document.getElementById('R56puCaUpuR7eQFm7rEWOv')){window.location.href='https://w3id.org/emmo/domain/neo#R56puCaUpuR7eQFm7rEWOv'; return false;}">https://w3id.org/emmo/domain/neo#R56puCaUpuR7eQFm7rEWOv</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CRInsertion_Unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7RRzaczCz4wVsf2ZSE3cz5' onclick="if(!document.getElementById('R7RRzaczCz4wVsf2ZSE3cz5')){window.location.href='https://w3id.org/emmo/domain/neo#R7RRzaczCz4wVsf2ZSE3cz5'; return false;}">lossOfOffSitePower_Fukushima</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RBwST6x27zdyWBgBunjc2Q9'>ControlRodInsertion</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RDmRDuXNQJPOriCxkLUlrUE"></div>
+   <div id="CRInsertion_Unit3"></div>
+
+CRInsertion_Unit3
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RDmRDuXNQJPOriCxkLUlrUE' onclick="if(!document.getElementById('RDmRDuXNQJPOriCxkLUlrUE')){window.location.href='https://w3id.org/emmo/domain/neo#RDmRDuXNQJPOriCxkLUlrUE'; return false;}">https://w3id.org/emmo/domain/neo#RDmRDuXNQJPOriCxkLUlrUE</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">CRInsertion_Unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7RRzaczCz4wVsf2ZSE3cz5' onclick="if(!document.getElementById('R7RRzaczCz4wVsf2ZSE3cz5')){window.location.href='https://w3id.org/emmo/domain/neo#R7RRzaczCz4wVsf2ZSE3cz5'; return false;}">lossOfOffSitePower_Fukushima</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RBwST6x27zdyWBgBunjc2Q9'>ControlRodInsertion</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `DieselGenerator <https://w3id.org/emmo/domain/neo#RCh38CRTgX4tnzCoB8auwPC>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R7xpEdKwbxANkjtrQrh0ep"></div>
+   <div id="dieselGenerator_Fukushima"></div>
+
+dieselGenerator_Fukushima
+"""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7xpEdKwbxANkjtrQrh0ep' onclick="if(!document.getElementById('R7xpEdKwbxANkjtrQrh0ep')){window.location.href='https://w3id.org/emmo/domain/neo#R7xpEdKwbxANkjtrQrh0ep'; return false;}">https://w3id.org/emmo/domain/neo#R7xpEdKwbxANkjtrQrh0ep</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">dieselGenerator_Fukushima</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RCh38CRTgX4tnzCoB8auwPC'>DieselGenerator</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `Earthquake <https://w3id.org/emmo/domain/neo#RCcdLHL2BqdRJQkmiKL4MDW>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RBHjDlLwaPMxKKtjq16Lw1c"></div>
+   <div id="tohokuEarthquake"></div>
+
+tohokuEarthquake
+""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBHjDlLwaPMxKKtjq16Lw1c' onclick="if(!document.getElementById('RBHjDlLwaPMxKKtjq16Lw1c')){window.location.href='https://w3id.org/emmo/domain/neo#RBHjDlLwaPMxKKtjq16Lw1c'; return false;}">https://w3id.org/emmo/domain/neo#RBHjDlLwaPMxKKtjq16Lw1c</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">tohokuEarthquake</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">affects</span></td>
+    <td class="element-table-value"><a href='#R7uvG224iPqEldlfFwndlKr' onclick="if(!document.getElementById('R7uvG224iPqEldlfFwndlKr')){window.location.href='https://w3id.org/emmo/domain/neo#R7uvG224iPqEldlfFwndlKr'; return false;}">unit_2</a>, <a href='#R8nP70kb2tjsTW1qDOmrdbC' onclick="if(!document.getElementById('R8nP70kb2tjsTW1qDOmrdbC')){window.location.href='https://w3id.org/emmo/domain/neo#R8nP70kb2tjsTW1qDOmrdbC'; return false;}">unit_4</a>, <a href='#R9icMA5hIFg4wyRyuVCUEYW' onclick="if(!document.getElementById('R9icMA5hIFg4wyRyuVCUEYW')){window.location.href='https://w3id.org/emmo/domain/neo#R9icMA5hIFg4wyRyuVCUEYW'; return false;}">unit_1</a>, <a href='#Rb5hP2Q5XG2czxqOFu5nb9' onclick="if(!document.getElementById('Rb5hP2Q5XG2czxqOFu5nb9')){window.location.href='https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9'; return false;}">unit_3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R56puCaUpuR7eQFm7rEWOv' onclick="if(!document.getElementById('R56puCaUpuR7eQFm7rEWOv')){window.location.href='https://w3id.org/emmo/domain/neo#R56puCaUpuR7eQFm7rEWOv'; return false;}">CRInsertion_Unit2</a>, <a href='#R7RRzaczCz4wVsf2ZSE3cz5' onclick="if(!document.getElementById('R7RRzaczCz4wVsf2ZSE3cz5')){window.location.href='https://w3id.org/emmo/domain/neo#R7RRzaczCz4wVsf2ZSE3cz5'; return false;}">lossOfOffSitePower_Fukushima</a>, <a href='#R7RYQTRTJpydcZySPvfj97U' onclick="if(!document.getElementById('R7RYQTRTJpydcZySPvfj97U')){window.location.href='https://w3id.org/emmo/domain/neo#R7RYQTRTJpydcZySPvfj97U'; return false;}">CRInsertion_Unit1</a>, <a href='#RDmRDuXNQJPOriCxkLUlrUE' onclick="if(!document.getElementById('RDmRDuXNQJPOriCxkLUlrUE')){window.location.href='https://w3id.org/emmo/domain/neo#RDmRDuXNQJPOriCxkLUlrUE'; return false;}">CRInsertion_Unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RCcdLHL2BqdRJQkmiKL4MDW'>Earthquake</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `Explosion <https://w3id.org/emmo/domain/neo#RBq9x5WmblYOc4D7eFlfpdJ>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RPcjVut6ArBpfKG9sYPMsM"></div>
+   <div id="explosionOfReactorBuilding_unit1"></div>
+
+explosionOfReactorBuilding_unit1
+""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RPcjVut6ArBpfKG9sYPMsM' onclick="if(!document.getElementById('RPcjVut6ArBpfKG9sYPMsM')){window.location.href='https://w3id.org/emmo/domain/neo#RPcjVut6ArBpfKG9sYPMsM'; return false;}">https://w3id.org/emmo/domain/neo#RPcjVut6ArBpfKG9sYPMsM</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">explosionOfReactorBuilding_unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RXcgBdYtloBN8Exe0yyXMw' onclick="if(!document.getElementById('RXcgBdYtloBN8Exe0yyXMw')){window.location.href='https://w3id.org/emmo/domain/neo#RXcgBdYtloBN8Exe0yyXMw'; return false;}">irregularWaterInjection_unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RBq9x5WmblYOc4D7eFlfpdJ'>Explosion</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RCZSMiyXPZ1w9KtBMir31du"></div>
+   <div id="explosionOfReactorBuilding_unit3"></div>
+
+explosionOfReactorBuilding_unit3
+""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RCZSMiyXPZ1w9KtBMir31du' onclick="if(!document.getElementById('RCZSMiyXPZ1w9KtBMir31du')){window.location.href='https://w3id.org/emmo/domain/neo#RCZSMiyXPZ1w9KtBMir31du'; return false;}">https://w3id.org/emmo/domain/neo#RCZSMiyXPZ1w9KtBMir31du</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">explosionOfReactorBuilding_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#Rld8nnNRbLNp5DMRfVK1Hs' onclick="if(!document.getElementById('Rld8nnNRbLNp5DMRfVK1Hs')){window.location.href='https://w3id.org/emmo/domain/neo#Rld8nnNRbLNp5DMRfVK1Hs'; return false;}">irregularWaterInjection_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RBq9x5WmblYOc4D7eFlfpdJ'>Explosion</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R8BzCYxsJkpBVMzHmrLDfBN"></div>
+   <div id="explosionOfReactorBuilding_unit4"></div>
+
+explosionOfReactorBuilding_unit4
+""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8BzCYxsJkpBVMzHmrLDfBN' onclick="if(!document.getElementById('R8BzCYxsJkpBVMzHmrLDfBN')){window.location.href='https://w3id.org/emmo/domain/neo#R8BzCYxsJkpBVMzHmrLDfBN'; return false;}">https://w3id.org/emmo/domain/neo#R8BzCYxsJkpBVMzHmrLDfBN</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">explosionOfReactorBuilding_unit4</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RBq9x5WmblYOc4D7eFlfpdJ'>Explosion</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `GasRelease <https://w3id.org/emmo/domain/neo#RDGBzCkWozL4RpG1CuIzwPi>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RBEpkkG2mXF3wnnZPT5lDoa"></div>
+   <div id="HydrogenRelease_unit3"></div>
+
+HydrogenRelease_unit3
+"""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBEpkkG2mXF3wnnZPT5lDoa' onclick="if(!document.getElementById('RBEpkkG2mXF3wnnZPT5lDoa')){window.location.href='https://w3id.org/emmo/domain/neo#RBEpkkG2mXF3wnnZPT5lDoa'; return false;}">https://w3id.org/emmo/domain/neo#RBEpkkG2mXF3wnnZPT5lDoa</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">HydrogenRelease_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R8BzCYxsJkpBVMzHmrLDfBN' onclick="if(!document.getElementById('R8BzCYxsJkpBVMzHmrLDfBN')){window.location.href='https://w3id.org/emmo/domain/neo#R8BzCYxsJkpBVMzHmrLDfBN'; return false;}">explosionOfReactorBuilding_unit4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDGBzCkWozL4RpG1CuIzwPi'>GasRelease</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `HPCIOperation <https://w3id.org/emmo/domain/neo#R7t1vs1VKDAzHkcQsFbt9JC>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R7TeIrUcoeFIohoZFYT6oHo"></div>
+   <div id="HPCIOperation_unit3"></div>
+
+HPCIOperation_unit3
+"""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7TeIrUcoeFIohoZFYT6oHo' onclick="if(!document.getElementById('R7TeIrUcoeFIohoZFYT6oHo')){window.location.href='https://w3id.org/emmo/domain/neo#R7TeIrUcoeFIohoZFYT6oHo'; return false;}">https://w3id.org/emmo/domain/neo#R7TeIrUcoeFIohoZFYT6oHo</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">HPCIOperation_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R71kogAKcOnrzKRRvJYzEnf' onclick="if(!document.getElementById('R71kogAKcOnrzKRRvJYzEnf')){window.location.href='https://w3id.org/emmo/domain/neo#R71kogAKcOnrzKRRvJYzEnf'; return false;}">regularWaterInjection_unit3</a>, <a href='#RCIQAmGtY5oJHuuVHp7Y9OF' onclick="if(!document.getElementById('RCIQAmGtY5oJHuuVHp7Y9OF')){window.location.href='https://w3id.org/emmo/domain/neo#RCIQAmGtY5oJHuuVHp7Y9OF'; return false;}">SCVentilation_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R7t1vs1VKDAzHkcQsFbt9JC'>HPCIOperation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `IrregularInjection <https://w3id.org/emmo/domain/neo#RRPYBSdeHQObrzQD5UT74I>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RXcgBdYtloBN8Exe0yyXMw"></div>
+   <div id="irregularWaterInjection_unit1"></div>
+
+irregularWaterInjection_unit1
+"""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RXcgBdYtloBN8Exe0yyXMw' onclick="if(!document.getElementById('RXcgBdYtloBN8Exe0yyXMw')){window.location.href='https://w3id.org/emmo/domain/neo#RXcgBdYtloBN8Exe0yyXMw'; return false;}">https://w3id.org/emmo/domain/neo#RXcgBdYtloBN8Exe0yyXMw</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">irregularWaterInjection_unit1</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRPYBSdeHQObrzQD5UT74I'>IrregularInjection</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RDAWOe94vcv6aVGTD0p8Rh6"></div>
+   <div id="irregularWaterInjection_unit2"></div>
+
+irregularWaterInjection_unit2
+"""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RDAWOe94vcv6aVGTD0p8Rh6' onclick="if(!document.getElementById('RDAWOe94vcv6aVGTD0p8Rh6')){window.location.href='https://w3id.org/emmo/domain/neo#RDAWOe94vcv6aVGTD0p8Rh6'; return false;}">https://w3id.org/emmo/domain/neo#RDAWOe94vcv6aVGTD0p8Rh6</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">irregularWaterInjection_unit2</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRPYBSdeHQObrzQD5UT74I'>IrregularInjection</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="Rld8nnNRbLNp5DMRfVK1Hs"></div>
+   <div id="irregularWaterInjection_unit3"></div>
+
+irregularWaterInjection_unit3
+"""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#Rld8nnNRbLNp5DMRfVK1Hs' onclick="if(!document.getElementById('Rld8nnNRbLNp5DMRfVK1Hs')){window.location.href='https://w3id.org/emmo/domain/neo#Rld8nnNRbLNp5DMRfVK1Hs'; return false;}">https://w3id.org/emmo/domain/neo#Rld8nnNRbLNp5DMRfVK1Hs</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">irregularWaterInjection_unit3</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRPYBSdeHQObrzQD5UT74I'>IrregularInjection</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `IsolationCondenserSystem <https://w3id.org/emmo/domain/neo#R7twPwtQmmXFTKrDWM3POCD>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RCGLvp3oNj6WAo2tvVy7DeU"></div>
+   <div id="ICSystem_unit1"></div>
+
+ICSystem_unit1
+""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RCGLvp3oNj6WAo2tvVy7DeU' onclick="if(!document.getElementById('RCGLvp3oNj6WAo2tvVy7DeU')){window.location.href='https://w3id.org/emmo/domain/neo#RCGLvp3oNj6WAo2tvVy7DeU'; return false;}">https://w3id.org/emmo/domain/neo#RCGLvp3oNj6WAo2tvVy7DeU</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">ICSystem_unit1</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R7twPwtQmmXFTKrDWM3POCD'>IsolationCondenserSystem</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `LossOfAllACPower <https://w3id.org/emmo/domain/neo#RDN44xs0tgwZS1p11BPMMKr>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RBKxneXt3UWJzKxOD5Inibz"></div>
+   <div id="ACPowerLoss_unit1"></div>
+
+ACPowerLoss_unit1
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBKxneXt3UWJzKxOD5Inibz' onclick="if(!document.getElementById('RBKxneXt3UWJzKxOD5Inibz')){window.location.href='https://w3id.org/emmo/domain/neo#RBKxneXt3UWJzKxOD5Inibz'; return false;}">https://w3id.org/emmo/domain/neo#RBKxneXt3UWJzKxOD5Inibz</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">ACPowerLoss_unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">follows</span></td>
+    <td class="element-table-value"><a href='#R8SCvSsZInboPn0aMi5hJ2b' onclick="if(!document.getElementById('R8SCvSsZInboPn0aMi5hJ2b')){window.location.href='https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b'; return false;}">tohokuTzunami</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7UHidTtMLlwJsXw3LunBVr' onclick="if(!document.getElementById('R7UHidTtMLlwJsXw3LunBVr')){window.location.href='https://w3id.org/emmo/domain/neo#R7UHidTtMLlwJsXw3LunBVr'; return false;}">DCPowerLoss_unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDN44xs0tgwZS1p11BPMMKr'>LossOfAllACPower</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R9lguEUksKNv9gLzWkqBDJ4"></div>
+   <div id="ACPowerLoss_unit3"></div>
+
+ACPowerLoss_unit3
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9lguEUksKNv9gLzWkqBDJ4' onclick="if(!document.getElementById('R9lguEUksKNv9gLzWkqBDJ4')){window.location.href='https://w3id.org/emmo/domain/neo#R9lguEUksKNv9gLzWkqBDJ4'; return false;}">https://w3id.org/emmo/domain/neo#R9lguEUksKNv9gLzWkqBDJ4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">ACPowerLoss_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R9L3ykUI6w5qe20x5hVL2mK' onclick="if(!document.getElementById('R9L3ykUI6w5qe20x5hVL2mK')){window.location.href='https://w3id.org/emmo/domain/neo#R9L3ykUI6w5qe20x5hVL2mK'; return false;}">RCICActivation_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDN44xs0tgwZS1p11BPMMKr'>LossOfAllACPower</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R7MkAFLocpCOTpR1W4846Wv"></div>
+   <div id="ACPowerLoss_unit4"></div>
+
+ACPowerLoss_unit4
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7MkAFLocpCOTpR1W4846Wv' onclick="if(!document.getElementById('R7MkAFLocpCOTpR1W4846Wv')){window.location.href='https://w3id.org/emmo/domain/neo#R7MkAFLocpCOTpR1W4846Wv'; return false;}">https://w3id.org/emmo/domain/neo#R7MkAFLocpCOTpR1W4846Wv</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">ACPowerLoss_unit4</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R5vADU834XOdmmbqErqMjD' onclick="if(!document.getElementById('R5vADU834XOdmmbqErqMjD')){window.location.href='https://w3id.org/emmo/domain/neo#R5vADU834XOdmmbqErqMjD'; return false;}">DCPowerLoss_unit4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDN44xs0tgwZS1p11BPMMKr'>LossOfAllACPower</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `LossOfDCPower <https://w3id.org/emmo/domain/neo#Rba6gbJ70iyZgFOVY5Z6Vo>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R7UHidTtMLlwJsXw3LunBVr"></div>
+   <div id="DCPowerLoss_unit1"></div>
+
+DCPowerLoss_unit1
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7UHidTtMLlwJsXw3LunBVr' onclick="if(!document.getElementById('R7UHidTtMLlwJsXw3LunBVr')){window.location.href='https://w3id.org/emmo/domain/neo#R7UHidTtMLlwJsXw3LunBVr'; return false;}">https://w3id.org/emmo/domain/neo#R7UHidTtMLlwJsXw3LunBVr</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">DCPowerLoss_unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">follows</span></td>
+    <td class="element-table-value"><a href='#R8SCvSsZInboPn0aMi5hJ2b' onclick="if(!document.getElementById('R8SCvSsZInboPn0aMi5hJ2b')){window.location.href='https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b'; return false;}">tohokuTzunami</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R9ci3rSU9PmVM9hDoObI7GN' onclick="if(!document.getElementById('R9ci3rSU9PmVM9hDoObI7GN')){window.location.href='https://w3id.org/emmo/domain/neo#R9ci3rSU9PmVM9hDoObI7GN'; return false;}">regularWaterInjection_unit1</a>, <a href='#R9t3qBNc7hgSJ9CltHNvCc4' onclick="if(!document.getElementById('R9t3qBNc7hgSJ9CltHNvCc4')){window.location.href='https://w3id.org/emmo/domain/neo#R9t3qBNc7hgSJ9CltHNvCc4'; return false;}">SCVentilation_unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#Rba6gbJ70iyZgFOVY5Z6Vo'>LossOfDCPower</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R5vADU834XOdmmbqErqMjD"></div>
+   <div id="DCPowerLoss_unit4"></div>
+
+DCPowerLoss_unit4
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R5vADU834XOdmmbqErqMjD' onclick="if(!document.getElementById('R5vADU834XOdmmbqErqMjD')){window.location.href='https://w3id.org/emmo/domain/neo#R5vADU834XOdmmbqErqMjD'; return false;}">https://w3id.org/emmo/domain/neo#R5vADU834XOdmmbqErqMjD</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">DCPowerLoss_unit4</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R8BzCYxsJkpBVMzHmrLDfBN' onclick="if(!document.getElementById('R8BzCYxsJkpBVMzHmrLDfBN')){window.location.href='https://w3id.org/emmo/domain/neo#R8BzCYxsJkpBVMzHmrLDfBN'; return false;}">explosionOfReactorBuilding_unit4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#Rba6gbJ70iyZgFOVY5Z6Vo'>LossOfDCPower</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `MainSteamIsolationValve <https://w3id.org/emmo/domain/neo#R9MK7U9YLf7RtEpfQTDDr1q>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R8MEESkThrtwrxXoXG6Fhjm"></div>
+   <div id="MSIV_Unit1"></div>
+
+MSIV_Unit1
+""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8MEESkThrtwrxXoXG6Fhjm' onclick="if(!document.getElementById('R8MEESkThrtwrxXoXG6Fhjm')){window.location.href='https://w3id.org/emmo/domain/neo#R8MEESkThrtwrxXoXG6Fhjm'; return false;}">https://w3id.org/emmo/domain/neo#R8MEESkThrtwrxXoXG6Fhjm</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">MSIV_Unit1</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R9MK7U9YLf7RtEpfQTDDr1q'>MainSteamIsolationValve</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R8wL8gWueAFQTEzJ4Rj2QKI"></div>
+   <div id="MSIV_Unit2"></div>
+
+MSIV_Unit2
+""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8wL8gWueAFQTEzJ4Rj2QKI' onclick="if(!document.getElementById('R8wL8gWueAFQTEzJ4Rj2QKI')){window.location.href='https://w3id.org/emmo/domain/neo#R8wL8gWueAFQTEzJ4Rj2QKI'; return false;}">https://w3id.org/emmo/domain/neo#R8wL8gWueAFQTEzJ4Rj2QKI</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">MSIV_Unit2</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R9MK7U9YLf7RtEpfQTDDr1q'>MainSteamIsolationValve</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'>isContainedBy</a> some <a href='https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr'>ContainmentBuilding</a></li><li><a href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'>isContainedBy</a> some <a href='https://w3id.org/emmo/domain/neo#RZtNAG3BL7lDm8L77EbEBd'>DryWell</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RBrcoh6pN7tToFnM1m59yXl"></div>
+   <div id="MSIV_Unit3"></div>
+
+MSIV_Unit3
+""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBrcoh6pN7tToFnM1m59yXl' onclick="if(!document.getElementById('RBrcoh6pN7tToFnM1m59yXl')){window.location.href='https://w3id.org/emmo/domain/neo#RBrcoh6pN7tToFnM1m59yXl'; return false;}">https://w3id.org/emmo/domain/neo#RBrcoh6pN7tToFnM1m59yXl</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">MSIV_Unit3</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R9MK7U9YLf7RtEpfQTDDr1q'>MainSteamIsolationValve</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'>isContainedBy</a> some <a href='https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr'>ContainmentBuilding</a></li><li><a href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'>isContainedBy</a> some <a href='https://w3id.org/emmo/domain/neo#RZtNAG3BL7lDm8L77EbEBd'>DryWell</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RTiXMunsU6yEXKeRVxMuQV"></div>
+   <div id="MSIV_Unit4"></div>
+
+MSIV_Unit4
+""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RTiXMunsU6yEXKeRVxMuQV' onclick="if(!document.getElementById('RTiXMunsU6yEXKeRVxMuQV')){window.location.href='https://w3id.org/emmo/domain/neo#RTiXMunsU6yEXKeRVxMuQV'; return false;}">https://w3id.org/emmo/domain/neo#RTiXMunsU6yEXKeRVxMuQV</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">MSIV_Unit4</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R9MK7U9YLf7RtEpfQTDDr1q'>MainSteamIsolationValve</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `NPPNormalOperation <https://w3id.org/emmo/domain/neo#RDpEA8qdRk99FAT0xSGZgGS>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R9Iwyc5qtHhh0QHOXsiris3"></div>
+   <div id="NPPNormalOperationRatedPower_Unit1"></div>
+
+NPPNormalOperationRatedPower_Unit1
+""""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9Iwyc5qtHhh0QHOXsiris3' onclick="if(!document.getElementById('R9Iwyc5qtHhh0QHOXsiris3')){window.location.href='https://w3id.org/emmo/domain/neo#R9Iwyc5qtHhh0QHOXsiris3'; return false;}">https://w3id.org/emmo/domain/neo#R9Iwyc5qtHhh0QHOXsiris3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">NPPNormalOperationRatedPower_Unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBHjDlLwaPMxKKtjq16Lw1c' onclick="if(!document.getElementById('RBHjDlLwaPMxKKtjq16Lw1c')){window.location.href='https://w3id.org/emmo/domain/neo#RBHjDlLwaPMxKKtjq16Lw1c'; return false;}">tohokuEarthquake</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDpEA8qdRk99FAT0xSGZgGS'>NPPNormalOperation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RDNEIxMazl0JpSeCgw0Nxqo"></div>
+   <div id="NPPNormalOperation_noFuel"></div>
+
+NPPNormalOperation_noFuel
+"""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RDNEIxMazl0JpSeCgw0Nxqo' onclick="if(!document.getElementById('RDNEIxMazl0JpSeCgw0Nxqo')){window.location.href='https://w3id.org/emmo/domain/neo#RDNEIxMazl0JpSeCgw0Nxqo'; return false;}">https://w3id.org/emmo/domain/neo#RDNEIxMazl0JpSeCgw0Nxqo</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">NPPNormalOperation_noFuel</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBHjDlLwaPMxKKtjq16Lw1c' onclick="if(!document.getElementById('RBHjDlLwaPMxKKtjq16Lw1c')){window.location.href='https://w3id.org/emmo/domain/neo#RBHjDlLwaPMxKKtjq16Lw1c'; return false;}">tohokuEarthquake</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDpEA8qdRk99FAT0xSGZgGS'>NPPNormalOperation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `NuclearPowerPlantUnit <https://w3id.org/emmo/domain/neo#RRKk7nTYd2pj3LFUG4j9yj>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RaHh8VTYDHA1krUVvo6jGG"></div>
+   <div id="NPPNormalOperationRatedPower_Unit3"></div>
+
+NPPNormalOperationRatedPower_Unit3
+""""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RaHh8VTYDHA1krUVvo6jGG' onclick="if(!document.getElementById('RaHh8VTYDHA1krUVvo6jGG')){window.location.href='https://w3id.org/emmo/domain/neo#RaHh8VTYDHA1krUVvo6jGG'; return false;}">https://w3id.org/emmo/domain/neo#RaHh8VTYDHA1krUVvo6jGG</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">NPPNormalOperationRatedPower_Unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBHjDlLwaPMxKKtjq16Lw1c' onclick="if(!document.getElementById('RBHjDlLwaPMxKKtjq16Lw1c')){window.location.href='https://w3id.org/emmo/domain/neo#RBHjDlLwaPMxKKtjq16Lw1c'; return false;}">tohokuEarthquake</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRKk7nTYd2pj3LFUG4j9yj'>NuclearPowerPlantUnit</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R9icMA5hIFg4wyRyuVCUEYW"></div>
+   <div id="unit_1"></div>
+
+unit_1
+""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9icMA5hIFg4wyRyuVCUEYW' onclick="if(!document.getElementById('R9icMA5hIFg4wyRyuVCUEYW')){window.location.href='https://w3id.org/emmo/domain/neo#R9icMA5hIFg4wyRyuVCUEYW'; return false;}">https://w3id.org/emmo/domain/neo#R9icMA5hIFg4wyRyuVCUEYW</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">unit_1</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRKk7nTYd2pj3LFUG4j9yj'>NuclearPowerPlantUnit</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R7uvG224iPqEldlfFwndlKr"></div>
+   <div id="unit_2"></div>
+
+unit_2
+""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7uvG224iPqEldlfFwndlKr' onclick="if(!document.getElementById('R7uvG224iPqEldlfFwndlKr')){window.location.href='https://w3id.org/emmo/domain/neo#R7uvG224iPqEldlfFwndlKr'; return false;}">https://w3id.org/emmo/domain/neo#R7uvG224iPqEldlfFwndlKr</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">unit_2</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRKk7nTYd2pj3LFUG4j9yj'>NuclearPowerPlantUnit</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="Rb5hP2Q5XG2czxqOFu5nb9"></div>
+   <div id="unit_3"></div>
+
+unit_3
+""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#Rb5hP2Q5XG2czxqOFu5nb9' onclick="if(!document.getElementById('Rb5hP2Q5XG2czxqOFu5nb9')){window.location.href='https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9'; return false;}">https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">unit_3</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRKk7nTYd2pj3LFUG4j9yj'>NuclearPowerPlantUnit</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R8nP70kb2tjsTW1qDOmrdbC"></div>
+   <div id="unit_4"></div>
+
+unit_4
+""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8nP70kb2tjsTW1qDOmrdbC' onclick="if(!document.getElementById('R8nP70kb2tjsTW1qDOmrdbC')){window.location.href='https://w3id.org/emmo/domain/neo#R8nP70kb2tjsTW1qDOmrdbC'; return false;}">https://w3id.org/emmo/domain/neo#R8nP70kb2tjsTW1qDOmrdbC</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">unit_4</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RRKk7nTYd2pj3LFUG4j9yj'>NuclearPowerPlantUnit</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `Operation <https://w3id.org/emmo/domain/neo#RlYMwSSvmqekLRLzmf5IzV>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R8Yr6YUUe0lh5UU0KHqF8Or"></div>
+   <div id="repeatedlyOpeningClosing_SRV_unit2"></div>
+
+repeatedlyOpeningClosing_SRV_unit2
+""""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8Yr6YUUe0lh5UU0KHqF8Or' onclick="if(!document.getElementById('R8Yr6YUUe0lh5UU0KHqF8Or')){window.location.href='https://w3id.org/emmo/domain/neo#R8Yr6YUUe0lh5UU0KHqF8Or'; return false;}">https://w3id.org/emmo/domain/neo#R8Yr6YUUe0lh5UU0KHqF8Or</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">repeatedlyOpeningClosing_SRV_unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R4UMKMNvIkmVZ4OSRIQ6Qv' onclick="if(!document.getElementById('R4UMKMNvIkmVZ4OSRIQ6Qv')){window.location.href='https://w3id.org/emmo/domain/neo#R4UMKMNvIkmVZ4OSRIQ6Qv'; return false;}">RCICActivation_unit2</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RlYMwSSvmqekLRLzmf5IzV'>Operation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RFvEhkHbiPwVuY8AasDXll"></div>
+   <div id="repeatedlyOpeningClosing_SRV_unit3"></div>
+
+repeatedlyOpeningClosing_SRV_unit3
+""""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RFvEhkHbiPwVuY8AasDXll' onclick="if(!document.getElementById('RFvEhkHbiPwVuY8AasDXll')){window.location.href='https://w3id.org/emmo/domain/neo#RFvEhkHbiPwVuY8AasDXll'; return false;}">https://w3id.org/emmo/domain/neo#RFvEhkHbiPwVuY8AasDXll</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">repeatedlyOpeningClosing_SRV_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R9L3ykUI6w5qe20x5hVL2mK' onclick="if(!document.getElementById('R9L3ykUI6w5qe20x5hVL2mK')){window.location.href='https://w3id.org/emmo/domain/neo#R9L3ykUI6w5qe20x5hVL2mK'; return false;}">RCICActivation_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RlYMwSSvmqekLRLzmf5IzV'>Operation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `PressureReliefValve <https://w3id.org/emmo/domain/neo#RDM3Wmp5f6fMXTDpEK3Dmsx>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RCOfDWUyHIup4OUW4FsBUNW"></div>
+   <div id="SRV_unit3"></div>
+
+SRV_unit3
+"""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RCOfDWUyHIup4OUW4FsBUNW' onclick="if(!document.getElementById('RCOfDWUyHIup4OUW4FsBUNW')){window.location.href='https://w3id.org/emmo/domain/neo#RCOfDWUyHIup4OUW4FsBUNW'; return false;}">https://w3id.org/emmo/domain/neo#RCOfDWUyHIup4OUW4FsBUNW</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SRV_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">altLabel</span></td>
+    <td class="element-table-value">SafetyReliefValve_unit3</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDM3Wmp5f6fMXTDpEK3Dmsx'>PressureReliefValve</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `PrimaryContainmentVentilation <https://w3id.org/emmo/domain/neo#R8FmlobZiHsCZi4CHKxgtMg>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R9t3qBNc7hgSJ9CltHNvCc4"></div>
+   <div id="SCVentilation_unit1"></div>
+
+SCVentilation_unit1
+"""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9t3qBNc7hgSJ9CltHNvCc4' onclick="if(!document.getElementById('R9t3qBNc7hgSJ9CltHNvCc4')){window.location.href='https://w3id.org/emmo/domain/neo#R9t3qBNc7hgSJ9CltHNvCc4'; return false;}">https://w3id.org/emmo/domain/neo#R9t3qBNc7hgSJ9CltHNvCc4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SCVentilation_unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RPcjVut6ArBpfKG9sYPMsM' onclick="if(!document.getElementById('RPcjVut6ArBpfKG9sYPMsM')){window.location.href='https://w3id.org/emmo/domain/neo#RPcjVut6ArBpfKG9sYPMsM'; return false;}">explosionOfReactorBuilding_unit1</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">successorOf</span></td>
+    <td class="element-table-value"><a href='#RC2M3wEsCROuuDC6Bjz9TLz' onclick="if(!document.getElementById('RC2M3wEsCROuuDC6Bjz9TLz')){window.location.href='https://w3id.org/emmo/domain/neo#RC2M3wEsCROuuDC6Bjz9TLz'; return false;}">pressureIncreasing_Unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R8FmlobZiHsCZi4CHKxgtMg'>PrimaryContainmentVentilation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RCIQAmGtY5oJHuuVHp7Y9OF"></div>
+   <div id="SCVentilation_unit3"></div>
+
+SCVentilation_unit3
+"""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RCIQAmGtY5oJHuuVHp7Y9OF' onclick="if(!document.getElementById('RCIQAmGtY5oJHuuVHp7Y9OF')){window.location.href='https://w3id.org/emmo/domain/neo#RCIQAmGtY5oJHuuVHp7Y9OF'; return false;}">https://w3id.org/emmo/domain/neo#RCIQAmGtY5oJHuuVHp7Y9OF</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SCVentilation_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">coexistsWith</span></td>
+    <td class="element-table-value"><a href='#R71kogAKcOnrzKRRvJYzEnf' onclick="if(!document.getElementById('R71kogAKcOnrzKRRvJYzEnf')){window.location.href='https://w3id.org/emmo/domain/neo#R71kogAKcOnrzKRRvJYzEnf'; return false;}">regularWaterInjection_unit3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBEpkkG2mXF3wnnZPT5lDoa' onclick="if(!document.getElementById('RBEpkkG2mXF3wnnZPT5lDoa')){window.location.href='https://w3id.org/emmo/domain/neo#RBEpkkG2mXF3wnnZPT5lDoa'; return false;}">HydrogenRelease_unit3</a>, <a href='#RCZSMiyXPZ1w9KtBMir31du' onclick="if(!document.getElementById('RCZSMiyXPZ1w9KtBMir31du')){window.location.href='https://w3id.org/emmo/domain/neo#RCZSMiyXPZ1w9KtBMir31du'; return false;}">explosionOfReactorBuilding_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R8FmlobZiHsCZi4CHKxgtMg'>PrimaryContainmentVentilation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `RHROperation <https://w3id.org/emmo/domain/neo#RB5vIXZFuMYcHWSzNAPjPtF>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R7c6WbN81RxcJpHXeGHXv8"></div>
+   <div id="lossOfUltimateHeatSink_unit1"></div>
+
+lossOfUltimateHeatSink_unit1
+""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7c6WbN81RxcJpHXeGHXv8' onclick="if(!document.getElementById('R7c6WbN81RxcJpHXeGHXv8')){window.location.href='https://w3id.org/emmo/domain/neo#R7c6WbN81RxcJpHXeGHXv8'; return false;}">https://w3id.org/emmo/domain/neo#R7c6WbN81RxcJpHXeGHXv8</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">lossOfUltimateHeatSink_unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBKxneXt3UWJzKxOD5Inibz' onclick="if(!document.getElementById('RBKxneXt3UWJzKxOD5Inibz')){window.location.href='https://w3id.org/emmo/domain/neo#RBKxneXt3UWJzKxOD5Inibz'; return false;}">ACPowerLoss_unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RB5vIXZFuMYcHWSzNAPjPtF'>RHROperation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RMp5GbDdB45DJyWFDXk4qT"></div>
+   <div id="lossOfUltimateHeatSink_unit2"></div>
+
+lossOfUltimateHeatSink_unit2
+""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RMp5GbDdB45DJyWFDXk4qT' onclick="if(!document.getElementById('RMp5GbDdB45DJyWFDXk4qT')){window.location.href='https://w3id.org/emmo/domain/neo#RMp5GbDdB45DJyWFDXk4qT'; return false;}">https://w3id.org/emmo/domain/neo#RMp5GbDdB45DJyWFDXk4qT</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">lossOfUltimateHeatSink_unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RVDTdBhCWWXCt9qvBB5o8o' onclick="if(!document.getElementById('RVDTdBhCWWXCt9qvBB5o8o')){window.location.href='https://w3id.org/emmo/domain/neo#RVDTdBhCWWXCt9qvBB5o8o'; return false;}">ACPowerLoss_unit2</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RB5vIXZFuMYcHWSzNAPjPtF'>RHROperation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R9om4FPZlN1Gg2qFReIfI60"></div>
+   <div id="lossOfUltimateHeatSink_unit3"></div>
+
+lossOfUltimateHeatSink_unit3
+""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9om4FPZlN1Gg2qFReIfI60' onclick="if(!document.getElementById('R9om4FPZlN1Gg2qFReIfI60')){window.location.href='https://w3id.org/emmo/domain/neo#R9om4FPZlN1Gg2qFReIfI60'; return false;}">https://w3id.org/emmo/domain/neo#R9om4FPZlN1Gg2qFReIfI60</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">lossOfUltimateHeatSink_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R9lguEUksKNv9gLzWkqBDJ4' onclick="if(!document.getElementById('R9lguEUksKNv9gLzWkqBDJ4')){window.location.href='https://w3id.org/emmo/domain/neo#R9lguEUksKNv9gLzWkqBDJ4'; return false;}">ACPowerLoss_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RB5vIXZFuMYcHWSzNAPjPtF'>RHROperation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RsZEl0qfySUbopX7Z6mlXE"></div>
+   <div id="lossOfUltimateHeatSink_unit4"></div>
+
+lossOfUltimateHeatSink_unit4
+""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RsZEl0qfySUbopX7Z6mlXE' onclick="if(!document.getElementById('RsZEl0qfySUbopX7Z6mlXE')){window.location.href='https://w3id.org/emmo/domain/neo#RsZEl0qfySUbopX7Z6mlXE'; return false;}">https://w3id.org/emmo/domain/neo#RsZEl0qfySUbopX7Z6mlXE</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">lossOfUltimateHeatSink_unit4</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7MkAFLocpCOTpR1W4846Wv' onclick="if(!document.getElementById('R7MkAFLocpCOTpR1W4846Wv')){window.location.href='https://w3id.org/emmo/domain/neo#R7MkAFLocpCOTpR1W4846Wv'; return false;}">ACPowerLoss_unit4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RB5vIXZFuMYcHWSzNAPjPtF'>RHROperation</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `ReactorCoreIsolationCoolingSystem <https://w3id.org/emmo/domain/neo#R9j7jE0NWQS6xBqDD8iJRbf>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R7MYrOmgGBYZ0JwNSP9CKGJ"></div>
+   <div id="RCICSystem_unit2"></div>
+
+RCICSystem_unit2
+""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7MYrOmgGBYZ0JwNSP9CKGJ' onclick="if(!document.getElementById('R7MYrOmgGBYZ0JwNSP9CKGJ')){window.location.href='https://w3id.org/emmo/domain/neo#R7MYrOmgGBYZ0JwNSP9CKGJ'; return false;}">https://w3id.org/emmo/domain/neo#R7MYrOmgGBYZ0JwNSP9CKGJ</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">RCICSystem_unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R8SCvSsZInboPn0aMi5hJ2b' onclick="if(!document.getElementById('R8SCvSsZInboPn0aMi5hJ2b')){window.location.href='https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b'; return false;}">tohokuTzunami</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R9j7jE0NWQS6xBqDD8iJRbf'>ReactorCoreIsolationCoolingSystem</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RPlulHioiJxZgZC1QMUgOL"></div>
+   <div id="RCICSystem_unit3"></div>
+
+RCICSystem_unit3
+""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RPlulHioiJxZgZC1QMUgOL' onclick="if(!document.getElementById('RPlulHioiJxZgZC1QMUgOL')){window.location.href='https://w3id.org/emmo/domain/neo#RPlulHioiJxZgZC1QMUgOL'; return false;}">https://w3id.org/emmo/domain/neo#RPlulHioiJxZgZC1QMUgOL</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">RCICSystem_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R8SCvSsZInboPn0aMi5hJ2b' onclick="if(!document.getElementById('R8SCvSsZInboPn0aMi5hJ2b')){window.location.href='https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b'; return false;}">tohokuTzunami</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">hasConstitutiveProcess</span></td>
+    <td class="element-table-value"><a href='#Rb5hP2Q5XG2czxqOFu5nb9' onclick="if(!document.getElementById('Rb5hP2Q5XG2czxqOFu5nb9')){window.location.href='https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9'; return false;}">unit_3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R9j7jE0NWQS6xBqDD8iJRbf'>ReactorCoreIsolationCoolingSystem</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'>isContainedBy</a> some <a href='https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr'>ContainmentBuilding</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `ReactorPressureVessel <https://w3id.org/emmo/domain/neo#RCRVu2hmIevYnx0eZzyJEPs>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R8NisCJkeUXZCMxKr9tKNJq"></div>
+   <div id="reactor_1_vessel"></div>
+
+reactor_1_vessel
+""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8NisCJkeUXZCMxKr9tKNJq' onclick="if(!document.getElementById('R8NisCJkeUXZCMxKr9tKNJq')){window.location.href='https://w3id.org/emmo/domain/neo#R8NisCJkeUXZCMxKr9tKNJq'; return false;}">https://w3id.org/emmo/domain/neo#R8NisCJkeUXZCMxKr9tKNJq</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">reactor_1_vessel</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RCRVu2hmIevYnx0eZzyJEPs'>ReactorPressureVessel</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key"><a href='https://w3id.org/emmo/emmo-lite#isConstituentOf'>isConstituentOf</a></span></td>
+    <td class="element-table-value"><a href='#R9icMA5hIFg4wyRyuVCUEYW' onclick="if(!document.getElementById('R9icMA5hIFg4wyRyuVCUEYW')){window.location.href='https://w3id.org/emmo/domain/neo#R9icMA5hIFg4wyRyuVCUEYW'; return false;}">unit_1</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `RegularInjection <https://w3id.org/emmo/domain/neo#RC5Uc3vBrAsYC8gCNkTsLH>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R9ci3rSU9PmVM9hDoObI7GN"></div>
+   <div id="regularWaterInjection_unit1"></div>
+
+regularWaterInjection_unit1
+"""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9ci3rSU9PmVM9hDoObI7GN' onclick="if(!document.getElementById('R9ci3rSU9PmVM9hDoObI7GN')){window.location.href='https://w3id.org/emmo/domain/neo#R9ci3rSU9PmVM9hDoObI7GN'; return false;}">https://w3id.org/emmo/domain/neo#R9ci3rSU9PmVM9hDoObI7GN</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">regularWaterInjection_unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RPcjVut6ArBpfKG9sYPMsM' onclick="if(!document.getElementById('RPcjVut6ArBpfKG9sYPMsM')){window.location.href='https://w3id.org/emmo/domain/neo#RPcjVut6ArBpfKG9sYPMsM'; return false;}">explosionOfReactorBuilding_unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RC5Uc3vBrAsYC8gCNkTsLH'>RegularInjection</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R71kogAKcOnrzKRRvJYzEnf"></div>
+   <div id="regularWaterInjection_unit3"></div>
+
+regularWaterInjection_unit3
+"""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R71kogAKcOnrzKRRvJYzEnf' onclick="if(!document.getElementById('R71kogAKcOnrzKRRvJYzEnf')){window.location.href='https://w3id.org/emmo/domain/neo#R71kogAKcOnrzKRRvJYzEnf'; return false;}">https://w3id.org/emmo/domain/neo#R71kogAKcOnrzKRRvJYzEnf</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">regularWaterInjection_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">coexistsWith</span></td>
+    <td class="element-table-value"><a href='#RCIQAmGtY5oJHuuVHp7Y9OF' onclick="if(!document.getElementById('RCIQAmGtY5oJHuuVHp7Y9OF')){window.location.href='https://w3id.org/emmo/domain/neo#RCIQAmGtY5oJHuuVHp7Y9OF'; return false;}">SCVentilation_unit3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RCZSMiyXPZ1w9KtBMir31du' onclick="if(!document.getElementById('RCZSMiyXPZ1w9KtBMir31du')){window.location.href='https://w3id.org/emmo/domain/neo#RCZSMiyXPZ1w9KtBMir31du'; return false;}">explosionOfReactorBuilding_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RC5Uc3vBrAsYC8gCNkTsLH'>RegularInjection</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `SystemClosing <https://w3id.org/emmo/domain/neo#R8bUZpp1yY81qmfgGNH0TyF>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RCJ4sUQgpXReJhv2l3TNlPt"></div>
+   <div id="closingMSIV_Unit1"></div>
+
+closingMSIV_Unit1
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RCJ4sUQgpXReJhv2l3TNlPt' onclick="if(!document.getElementById('RCJ4sUQgpXReJhv2l3TNlPt')){window.location.href='https://w3id.org/emmo/domain/neo#RCJ4sUQgpXReJhv2l3TNlPt'; return false;}">https://w3id.org/emmo/domain/neo#RCJ4sUQgpXReJhv2l3TNlPt</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">closingMSIV_Unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBnZe6rQs3iQOzfyrY5AKRG' onclick="if(!document.getElementById('RBnZe6rQs3iQOzfyrY5AKRG')){window.location.href='https://w3id.org/emmo/domain/neo#RBnZe6rQs3iQOzfyrY5AKRG'; return false;}">dieselGeneratorActivation_Fukushima</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R8bUZpp1yY81qmfgGNH0TyF'>SystemClosing</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R7OojlUGWcg81Y4DnKKUYtE"></div>
+   <div id="closingMSIV_Unit4"></div>
+
+closingMSIV_Unit4
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7OojlUGWcg81Y4DnKKUYtE' onclick="if(!document.getElementById('R7OojlUGWcg81Y4DnKKUYtE')){window.location.href='https://w3id.org/emmo/domain/neo#R7OojlUGWcg81Y4DnKKUYtE'; return false;}">https://w3id.org/emmo/domain/neo#R7OojlUGWcg81Y4DnKKUYtE</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">closingMSIV_Unit4</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBnZe6rQs3iQOzfyrY5AKRG' onclick="if(!document.getElementById('RBnZe6rQs3iQOzfyrY5AKRG')){window.location.href='https://w3id.org/emmo/domain/neo#RBnZe6rQs3iQOzfyrY5AKRG'; return false;}">dieselGeneratorActivation_Fukushima</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R8bUZpp1yY81qmfgGNH0TyF'>SystemClosing</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `SystemStarting <https://w3id.org/emmo/domain/neo#RDuDSbKh236WI6rqMad7Ar4>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RCSOjPEJEBrRfStCCjfidCL"></div>
+   <div id="ICActivation_unit1"></div>
+
+ICActivation_unit1
+""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RCSOjPEJEBrRfStCCjfidCL' onclick="if(!document.getElementById('RCSOjPEJEBrRfStCCjfidCL')){window.location.href='https://w3id.org/emmo/domain/neo#RCSOjPEJEBrRfStCCjfidCL'; return false;}">https://w3id.org/emmo/domain/neo#RCSOjPEJEBrRfStCCjfidCL</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">ICActivation_unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R8SCvSsZInboPn0aMi5hJ2b' onclick="if(!document.getElementById('R8SCvSsZInboPn0aMi5hJ2b')){window.location.href='https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b'; return false;}">tohokuTzunami</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">successorOf</span></td>
+    <td class="element-table-value"><a href='#RC2M3wEsCROuuDC6Bjz9TLz' onclick="if(!document.getElementById('RC2M3wEsCROuuDC6Bjz9TLz')){window.location.href='https://w3id.org/emmo/domain/neo#RC2M3wEsCROuuDC6Bjz9TLz'; return false;}">pressureIncreasing_Unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDuDSbKh236WI6rqMad7Ar4'>SystemStarting</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R4UMKMNvIkmVZ4OSRIQ6Qv"></div>
+   <div id="RCICActivation_unit2"></div>
+
+RCICActivation_unit2
+""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R4UMKMNvIkmVZ4OSRIQ6Qv' onclick="if(!document.getElementById('R4UMKMNvIkmVZ4OSRIQ6Qv')){window.location.href='https://w3id.org/emmo/domain/neo#R4UMKMNvIkmVZ4OSRIQ6Qv'; return false;}">https://w3id.org/emmo/domain/neo#R4UMKMNvIkmVZ4OSRIQ6Qv</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">RCICActivation_unit2</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDuDSbKh236WI6rqMad7Ar4'>SystemStarting</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R9L3ykUI6w5qe20x5hVL2mK"></div>
+   <div id="RCICActivation_unit3"></div>
+
+RCICActivation_unit3
+""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9L3ykUI6w5qe20x5hVL2mK' onclick="if(!document.getElementById('R9L3ykUI6w5qe20x5hVL2mK')){window.location.href='https://w3id.org/emmo/domain/neo#R9L3ykUI6w5qe20x5hVL2mK'; return false;}">https://w3id.org/emmo/domain/neo#R9L3ykUI6w5qe20x5hVL2mK</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">RCICActivation_unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7TeIrUcoeFIohoZFYT6oHo' onclick="if(!document.getElementById('R7TeIrUcoeFIohoZFYT6oHo')){window.location.href='https://w3id.org/emmo/domain/neo#R7TeIrUcoeFIohoZFYT6oHo'; return false;}">HPCIOperation_unit3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">hasBehaviour</span></td>
+    <td class="element-table-value"><a href='#RPlulHioiJxZgZC1QMUgOL' onclick="if(!document.getElementById('RPlulHioiJxZgZC1QMUgOL')){window.location.href='https://w3id.org/emmo/domain/neo#RPlulHioiJxZgZC1QMUgOL'; return false;}">RCICSystem_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDuDSbKh236WI6rqMad7Ar4'>SystemStarting</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RBnZe6rQs3iQOzfyrY5AKRG"></div>
+   <div id="dieselGeneratorActivation_Fukushima"></div>
+
+dieselGeneratorActivation_Fukushima
+"""""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBnZe6rQs3iQOzfyrY5AKRG' onclick="if(!document.getElementById('RBnZe6rQs3iQOzfyrY5AKRG')){window.location.href='https://w3id.org/emmo/domain/neo#RBnZe6rQs3iQOzfyrY5AKRG'; return false;}">https://w3id.org/emmo/domain/neo#RBnZe6rQs3iQOzfyrY5AKRG</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">dieselGeneratorActivation_Fukushima</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">affects</span></td>
+    <td class="element-table-value"><a href='#R7uvG224iPqEldlfFwndlKr' onclick="if(!document.getElementById('R7uvG224iPqEldlfFwndlKr')){window.location.href='https://w3id.org/emmo/domain/neo#R7uvG224iPqEldlfFwndlKr'; return false;}">unit_2</a>, <a href='#R8nP70kb2tjsTW1qDOmrdbC' onclick="if(!document.getElementById('R8nP70kb2tjsTW1qDOmrdbC')){window.location.href='https://w3id.org/emmo/domain/neo#R8nP70kb2tjsTW1qDOmrdbC'; return false;}">unit_4</a>, <a href='#R9icMA5hIFg4wyRyuVCUEYW' onclick="if(!document.getElementById('R9icMA5hIFg4wyRyuVCUEYW')){window.location.href='https://w3id.org/emmo/domain/neo#R9icMA5hIFg4wyRyuVCUEYW'; return false;}">unit_1</a>, <a href='#Rb5hP2Q5XG2czxqOFu5nb9' onclick="if(!document.getElementById('Rb5hP2Q5XG2czxqOFu5nb9')){window.location.href='https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9'; return false;}">unit_3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R8SCvSsZInboPn0aMi5hJ2b' onclick="if(!document.getElementById('R8SCvSsZInboPn0aMi5hJ2b')){window.location.href='https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b'; return false;}">tohokuTzunami</a>, <a href='#RB4janzOcDoxSfpU6974nab' onclick="if(!document.getElementById('RB4janzOcDoxSfpU6974nab')){window.location.href='https://w3id.org/emmo/domain/neo#RB4janzOcDoxSfpU6974nab'; return false;}">pressureIncreasing_Unit2</a>, <a href='#RC2M3wEsCROuuDC6Bjz9TLz' onclick="if(!document.getElementById('RC2M3wEsCROuuDC6Bjz9TLz')){window.location.href='https://w3id.org/emmo/domain/neo#RC2M3wEsCROuuDC6Bjz9TLz'; return false;}">pressureIncreasing_Unit1</a>, <a href='#RC6oDea7metjydM6Dr1mJsi' onclick="if(!document.getElementById('RC6oDea7metjydM6Dr1mJsi')){window.location.href='https://w3id.org/emmo/domain/neo#RC6oDea7metjydM6Dr1mJsi'; return false;}">pressureIncreasing_Unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RDuDSbKh236WI6rqMad7Ar4'>SystemStarting</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `Thing <http://www.w3.org/2002/07/owl#Thing>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RVDTdBhCWWXCt9qvBB5o8o"></div>
+   <div id="ACPowerLoss_unit2"></div>
+
+ACPowerLoss_unit2
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RVDTdBhCWWXCt9qvBB5o8o' onclick="if(!document.getElementById('RVDTdBhCWWXCt9qvBB5o8o')){window.location.href='https://w3id.org/emmo/domain/neo#RVDTdBhCWWXCt9qvBB5o8o'; return false;}">https://w3id.org/emmo/domain/neo#RVDTdBhCWWXCt9qvBB5o8o</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">ACPowerLoss_unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R9d1EKHudbhPmfvQxlND3Wr' onclick="if(!document.getElementById('R9d1EKHudbhPmfvQxlND3Wr')){window.location.href='https://w3id.org/emmo/domain/neo#R9d1EKHudbhPmfvQxlND3Wr'; return false;}">DCPowerLoss_unit2</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R9d1EKHudbhPmfvQxlND3Wr"></div>
+   <div id="DCPowerLoss_unit2"></div>
+
+DCPowerLoss_unit2
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9d1EKHudbhPmfvQxlND3Wr' onclick="if(!document.getElementById('R9d1EKHudbhPmfvQxlND3Wr')){window.location.href='https://w3id.org/emmo/domain/neo#R9d1EKHudbhPmfvQxlND3Wr'; return false;}">https://w3id.org/emmo/domain/neo#R9d1EKHudbhPmfvQxlND3Wr</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">DCPowerLoss_unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RDAWOe94vcv6aVGTD0p8Rh6' onclick="if(!document.getElementById('RDAWOe94vcv6aVGTD0p8Rh6')){window.location.href='https://w3id.org/emmo/domain/neo#RDAWOe94vcv6aVGTD0p8Rh6'; return false;}">irregularWaterInjection_unit2</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>https://w3id.org/emmo/emmo-lite#<a href='https://w3id.org/emmo/0.0.7/elite#isBehaviourOf'>isBehaviourOf</a> some <a href='https://w3id.org/emmo/domain/neo#RRVTDj2E9x5cjit7EQ9Dkx'>DCOperationalPowerSource</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RB9SU6UpAJ8MygM1uCXbEzt"></div>
+   <div id="NPPNormalOperationRatedPower_Unit2"></div>
+
+NPPNormalOperationRatedPower_Unit2
+""""""""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RB9SU6UpAJ8MygM1uCXbEzt' onclick="if(!document.getElementById('RB9SU6UpAJ8MygM1uCXbEzt')){window.location.href='https://w3id.org/emmo/domain/neo#RB9SU6UpAJ8MygM1uCXbEzt'; return false;}">https://w3id.org/emmo/domain/neo#RB9SU6UpAJ8MygM1uCXbEzt</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">NPPNormalOperationRatedPower_Unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBHjDlLwaPMxKKtjq16Lw1c' onclick="if(!document.getElementById('RBHjDlLwaPMxKKtjq16Lw1c')){window.location.href='https://w3id.org/emmo/domain/neo#RBHjDlLwaPMxKKtjq16Lw1c'; return false;}">tohokuEarthquake</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>https://w3id.org/emmo/emmo-lite#<a href='https://w3id.org/emmo/0.0.7/elite#isConstitutiveProcessOf'>isConstitutiveProcessOf</a> some <a href='https://w3id.org/emmo/domain/neo#R0N27qMQzeRjM0vSOeAvUT'>NuclearPowerPlant</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R9ww5067sycKsLf6pU7vT06"></div>
+   <div id="SRV_unit2"></div>
+
+SRV_unit2
+"""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R9ww5067sycKsLf6pU7vT06' onclick="if(!document.getElementById('R9ww5067sycKsLf6pU7vT06')){window.location.href='https://w3id.org/emmo/domain/neo#R9ww5067sycKsLf6pU7vT06'; return false;}">https://w3id.org/emmo/domain/neo#R9ww5067sycKsLf6pU7vT06</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">SRV_unit2</td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li><a href='https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c'>isContainedBy</a> some <a href='https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr'>ContainmentBuilding</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RBfahJ7XEvDRY0I74gA4EhW"></div>
+   <div id="closingMSIV_Unit2"></div>
+
+closingMSIV_Unit2
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBfahJ7XEvDRY0I74gA4EhW' onclick="if(!document.getElementById('RBfahJ7XEvDRY0I74gA4EhW')){window.location.href='https://w3id.org/emmo/domain/neo#RBfahJ7XEvDRY0I74gA4EhW'; return false;}">https://w3id.org/emmo/domain/neo#RBfahJ7XEvDRY0I74gA4EhW</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">closingMSIV_Unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBnZe6rQs3iQOzfyrY5AKRG' onclick="if(!document.getElementById('RBnZe6rQs3iQOzfyrY5AKRG')){window.location.href='https://w3id.org/emmo/domain/neo#RBnZe6rQs3iQOzfyrY5AKRG'; return false;}">dieselGeneratorActivation_Fukushima</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>https://w3id.org/emmo/emmo-lite#<a href='https://w3id.org/emmo/0.0.7/elite#isBehaviourOf'>isBehaviourOf</a> some <a href='https://w3id.org/emmo/domain/neo#RBsAUchYFBwAtcVUeFr8EFq'>PipePlantValve</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RBc3mI1yVMSGjTWyWdVvMiP"></div>
+   <div id="closingMSIV_Unit3"></div>
+
+closingMSIV_Unit3
+"""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RBc3mI1yVMSGjTWyWdVvMiP' onclick="if(!document.getElementById('RBc3mI1yVMSGjTWyWdVvMiP')){window.location.href='https://w3id.org/emmo/domain/neo#RBc3mI1yVMSGjTWyWdVvMiP'; return false;}">https://w3id.org/emmo/domain/neo#RBc3mI1yVMSGjTWyWdVvMiP</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">closingMSIV_Unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RBnZe6rQs3iQOzfyrY5AKRG' onclick="if(!document.getElementById('RBnZe6rQs3iQOzfyrY5AKRG')){window.location.href='https://w3id.org/emmo/domain/neo#RBnZe6rQs3iQOzfyrY5AKRG'; return false;}">dieselGeneratorActivation_Fukushima</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Restrictions</span></td>
+    <td class="element-table-value"><div class="restriction-list"><ul><li>https://w3id.org/emmo/emmo-lite#<a href='https://w3id.org/emmo/0.0.7/elite#isBehaviourOf'>isBehaviourOf</a> some <a href='https://w3id.org/emmo/domain/neo#RBsAUchYFBwAtcVUeFr8EFq'>PipePlantValve</a></li></ul></div></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="R7RRzaczCz4wVsf2ZSE3cz5"></div>
+   <div id="lossOfOffSitePower_Fukushima"></div>
+
+lossOfOffSitePower_Fukushima
+""""""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R7RRzaczCz4wVsf2ZSE3cz5' onclick="if(!document.getElementById('R7RRzaczCz4wVsf2ZSE3cz5')){window.location.href='https://w3id.org/emmo/domain/neo#R7RRzaczCz4wVsf2ZSE3cz5'; return false;}">https://w3id.org/emmo/domain/neo#R7RRzaczCz4wVsf2ZSE3cz5</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">lossOfOffSitePower_Fukushima</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">affects</span></td>
+    <td class="element-table-value"><a href='#R7uvG224iPqEldlfFwndlKr' onclick="if(!document.getElementById('R7uvG224iPqEldlfFwndlKr')){window.location.href='https://w3id.org/emmo/domain/neo#R7uvG224iPqEldlfFwndlKr'; return false;}">unit_2</a>, <a href='#R8nP70kb2tjsTW1qDOmrdbC' onclick="if(!document.getElementById('R8nP70kb2tjsTW1qDOmrdbC')){window.location.href='https://w3id.org/emmo/domain/neo#R8nP70kb2tjsTW1qDOmrdbC'; return false;}">unit_4</a>, <a href='#R9icMA5hIFg4wyRyuVCUEYW' onclick="if(!document.getElementById('R9icMA5hIFg4wyRyuVCUEYW')){window.location.href='https://w3id.org/emmo/domain/neo#R9icMA5hIFg4wyRyuVCUEYW'; return false;}">unit_1</a>, <a href='#Rb5hP2Q5XG2czxqOFu5nb9' onclick="if(!document.getElementById('Rb5hP2Q5XG2czxqOFu5nb9')){window.location.href='https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9'; return false;}">unit_3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7OojlUGWcg81Y4DnKKUYtE' onclick="if(!document.getElementById('R7OojlUGWcg81Y4DnKKUYtE')){window.location.href='https://w3id.org/emmo/domain/neo#R7OojlUGWcg81Y4DnKKUYtE'; return false;}">closingMSIV_Unit4</a>, <a href='#RBc3mI1yVMSGjTWyWdVvMiP' onclick="if(!document.getElementById('RBc3mI1yVMSGjTWyWdVvMiP')){window.location.href='https://w3id.org/emmo/domain/neo#RBc3mI1yVMSGjTWyWdVvMiP'; return false;}">closingMSIV_Unit3</a>, <a href='#RBfahJ7XEvDRY0I74gA4EhW' onclick="if(!document.getElementById('RBfahJ7XEvDRY0I74gA4EhW')){window.location.href='https://w3id.org/emmo/domain/neo#RBfahJ7XEvDRY0I74gA4EhW'; return false;}">closingMSIV_Unit2</a>, <a href='#RCJ4sUQgpXReJhv2l3TNlPt' onclick="if(!document.getElementById('RCJ4sUQgpXReJhv2l3TNlPt')){window.location.href='https://w3id.org/emmo/domain/neo#RCJ4sUQgpXReJhv2l3TNlPt'; return false;}">closingMSIV_Unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RC6oDea7metjydM6Dr1mJsi"></div>
+   <div id="pressureIncreasing_Unit3"></div>
+
+pressureIncreasing_Unit3
+""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RC6oDea7metjydM6Dr1mJsi' onclick="if(!document.getElementById('RC6oDea7metjydM6Dr1mJsi')){window.location.href='https://w3id.org/emmo/domain/neo#RC6oDea7metjydM6Dr1mJsi'; return false;}">https://w3id.org/emmo/domain/neo#RC6oDea7metjydM6Dr1mJsi</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">pressureIncreasing_Unit3</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">affects</span></td>
+    <td class="element-table-value"><a href='#Rb5hP2Q5XG2czxqOFu5nb9' onclick="if(!document.getElementById('Rb5hP2Q5XG2czxqOFu5nb9')){window.location.href='https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9'; return false;}">unit_3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RFvEhkHbiPwVuY8AasDXll' onclick="if(!document.getElementById('RFvEhkHbiPwVuY8AasDXll')){window.location.href='https://w3id.org/emmo/domain/neo#RFvEhkHbiPwVuY8AasDXll'; return false;}">repeatedlyOpeningClosing_SRV_unit3</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='http://www.w3.org/2002/07/owl#Thing'>Thing</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `Tsunami <https://w3id.org/emmo/domain/neo#RvstZtdRQckXTqUl1UK5Is>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="R8SCvSsZInboPn0aMi5hJ2b"></div>
+   <div id="tohokuTzunami"></div>
+
+tohokuTzunami
+"""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#R8SCvSsZInboPn0aMi5hJ2b' onclick="if(!document.getElementById('R8SCvSsZInboPn0aMi5hJ2b')){window.location.href='https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b'; return false;}">https://w3id.org/emmo/domain/neo#R8SCvSsZInboPn0aMi5hJ2b</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">tohokuTzunami</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">affects</span></td>
+    <td class="element-table-value"><a href='#R7uvG224iPqEldlfFwndlKr' onclick="if(!document.getElementById('R7uvG224iPqEldlfFwndlKr')){window.location.href='https://w3id.org/emmo/domain/neo#R7uvG224iPqEldlfFwndlKr'; return false;}">unit_2</a>, <a href='#R8nP70kb2tjsTW1qDOmrdbC' onclick="if(!document.getElementById('R8nP70kb2tjsTW1qDOmrdbC')){window.location.href='https://w3id.org/emmo/domain/neo#R8nP70kb2tjsTW1qDOmrdbC'; return false;}">unit_4</a>, <a href='#R9icMA5hIFg4wyRyuVCUEYW' onclick="if(!document.getElementById('R9icMA5hIFg4wyRyuVCUEYW')){window.location.href='https://w3id.org/emmo/domain/neo#R9icMA5hIFg4wyRyuVCUEYW'; return false;}">unit_1</a>, <a href='#Rb5hP2Q5XG2czxqOFu5nb9' onclick="if(!document.getElementById('Rb5hP2Q5XG2czxqOFu5nb9')){window.location.href='https://w3id.org/emmo/domain/neo#Rb5hP2Q5XG2czxqOFu5nb9'; return false;}">unit_3</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R7c6WbN81RxcJpHXeGHXv8' onclick="if(!document.getElementById('R7c6WbN81RxcJpHXeGHXv8')){window.location.href='https://w3id.org/emmo/domain/neo#R7c6WbN81RxcJpHXeGHXv8'; return false;}">lossOfUltimateHeatSink_unit1</a>, <a href='#R9om4FPZlN1Gg2qFReIfI60' onclick="if(!document.getElementById('R9om4FPZlN1Gg2qFReIfI60')){window.location.href='https://w3id.org/emmo/domain/neo#R9om4FPZlN1Gg2qFReIfI60'; return false;}">lossOfUltimateHeatSink_unit3</a>, <a href='#RMp5GbDdB45DJyWFDXk4qT' onclick="if(!document.getElementById('RMp5GbDdB45DJyWFDXk4qT')){window.location.href='https://w3id.org/emmo/domain/neo#RMp5GbDdB45DJyWFDXk4qT'; return false;}">lossOfUltimateHeatSink_unit2</a>, <a href='#RsZEl0qfySUbopX7Z6mlXE' onclick="if(!document.getElementById('RsZEl0qfySUbopX7Z6mlXE')){window.location.href='https://w3id.org/emmo/domain/neo#RsZEl0qfySUbopX7Z6mlXE'; return false;}">lossOfUltimateHeatSink_unit4</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#RvstZtdRQckXTqUl1UK5Is'>Tsunami</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+
+Individuals of class `UnintendedEvent <https://w3id.org/emmo/domain/neo#R7pKuzitkkIAgc5NxDlqfH4>`__
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. raw:: html
+
+   <div id="RC2M3wEsCROuuDC6Bjz9TLz"></div>
+   <div id="pressureIncreasing_Unit1"></div>
+
+pressureIncreasing_Unit1
+""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RC2M3wEsCROuuDC6Bjz9TLz' onclick="if(!document.getElementById('RC2M3wEsCROuuDC6Bjz9TLz')){window.location.href='https://w3id.org/emmo/domain/neo#RC2M3wEsCROuuDC6Bjz9TLz'; return false;}">https://w3id.org/emmo/domain/neo#RC2M3wEsCROuuDC6Bjz9TLz</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">pressureIncreasing_Unit1</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#RCSOjPEJEBrRfStCCjfidCL' onclick="if(!document.getElementById('RCSOjPEJEBrRfStCCjfidCL')){window.location.href='https://w3id.org/emmo/domain/neo#RCSOjPEJEBrRfStCCjfidCL'; return false;}">ICActivation_unit1</a></td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">successorOf</span></td>
+    <td class="element-table-value"><a href='#RCJ4sUQgpXReJhv2l3TNlPt' onclick="if(!document.getElementById('RCJ4sUQgpXReJhv2l3TNlPt')){window.location.href='https://w3id.org/emmo/domain/neo#RCJ4sUQgpXReJhv2l3TNlPt'; return false;}">closingMSIV_Unit1</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R7pKuzitkkIAgc5NxDlqfH4'>UnintendedEvent</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+
+
+.. raw:: html
+
+   <div id="RB4janzOcDoxSfpU6974nab"></div>
+   <div id="pressureIncreasing_Unit2"></div>
+
+pressureIncreasing_Unit2
+""""""""""""""""""""""""
+
+.. raw:: html
+
+  <span class="entity-badge entity-individual">Individual</span>
+  <table class="element-table entity-individual">
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">IRI</span></td>
+    <td class="element-table-value"><a href='#RB4janzOcDoxSfpU6974nab' onclick="if(!document.getElementById('RB4janzOcDoxSfpU6974nab')){window.location.href='https://w3id.org/emmo/domain/neo#RB4janzOcDoxSfpU6974nab'; return false;}">https://w3id.org/emmo/domain/neo#RB4janzOcDoxSfpU6974nab</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-annotations" colspan="2">Annotations</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">prefLabel</span></td>
+    <td class="element-table-value">pressureIncreasing_Unit2</td>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">foregoes</span></td>
+    <td class="element-table-value"><a href='#R8Yr6YUUe0lh5UU0KHqF8Or' onclick="if(!document.getElementById('R8Yr6YUUe0lh5UU0KHqF8Or')){window.location.href='https://w3id.org/emmo/domain/neo#R8Yr6YUUe0lh5UU0KHqF8Or'; return false;}">repeatedlyOpeningClosing_SRV_unit2</a></td>
+  </tr>
+  <tr>
+    <th class="element-table-formal-description" colspan="2">Formal description</th>
+  </tr>
+  <tr>
+    <td class="element-table-key"><span class="element-table-key">Instance of</span></td>
+    <td class="element-table-value"><a href='https://w3id.org/emmo/domain/neo#R7pKuzitkkIAgc5NxDlqfH4'>UnintendedEvent</a></td>
+  </tr>
+  </table>
+
+  </table>
+
+
+

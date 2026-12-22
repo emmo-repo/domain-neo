@@ -1,0 +1,962 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "neo": "https://w3id.org/emmo/domain/neo#",
+    "CanAccessIn": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBbSkE1mWA7Oq2RnEiKiOzM",
+      "@type": "@id"
+    },
+    "isContainedBy": {
+      "@id": "https://w3id.org/emmo/domain/neo#RB4rNlczhggIx7lqdEK2d9c",
+      "@type": "@id"
+    },
+    "comment": {
+      "@id": "https://w3id.org/emmo/domain/neo#RR3uD2d7YfhHohfv2Nm6sX",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "definition": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8xx0dhbEh1tjGMDwNZfckV",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "example": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9Q7fCgWnAkzqnVMtRJ4WDv",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "referenceINIS": {
+      "@id": "https://w3id.org/emmo/domain/neo#referenceINIS",
+      "@type": "http://www.w3.org/1999/02/22-rdf-syntax-ns#plainLiteral"
+    },
+    "referenceISO": {
+      "@id": "https://w3id.org/emmo/domain/neo#referenceISO",
+      "@type": "http://www.w3.org/2001/XMLSchema#normalizedString"
+    },
+    "referenceNRC": {
+      "@id": "https://w3id.org/emmo/domain/neo#referenceNRC",
+      "@type": "http://www.w3.org/2001/XMLSchema#normalizedString"
+    },
+    "referenceNSSG": {
+      "@id": "https://w3id.org/emmo/domain/neo#referenceNSSG",
+      "@type": "http://www.w3.org/2001/XMLSchema#normalizedString"
+    },
+    "AOOControl": {
+      "@id": "https://w3id.org/emmo/domain/neo#RC9Vnqc96TS4VVdygnxu8UP",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ActivatedMaterial": {
+      "@id": "https://w3id.org/emmo/domain/neo#RC5rdqmZ9FmptamkomAjr4J",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "AnticipatedOperationalOccurrence": {
+      "@id": "https://w3id.org/emmo/domain/neo#R78xqY4QQFGfjRzx8MpzQWe",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "AnticipatedOperationalOccurrenceEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBvFxrHecZjciXe2qvDn2vv",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "AreaEvacuation": {
+      "@id": "https://w3id.org/emmo/domain/neo#RUfmPQytgoT4sAaWFKoKAG",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ArtificialRadioactiveMaterial": {
+      "@id": "https://w3id.org/emmo/domain/neo#ArtificialRadioactiveMaterial",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Atom": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7qv2nUGxSNZRvXyF3CXPTr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "AutomaticMonitoring": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7f91MxYlPSe16WDD1Wtw5E",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "AutomaticReactorDepressurization": {
+      "@id": "https://w3id.org/emmo/domain/neo#R1pzLL39gf2pPU0vtkTmnm",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BackupPowerSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBPz6UINahiYOAyy7SWLOIs",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BackwashValvePit": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCJLElMudONs6LAhEPd8PjG",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BeyondDesignBasisAccident": {
+      "@id": "https://w3id.org/emmo/domain/neo#R95M6reIX3ya776PtOPLGmY",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BoilingWaterReactor": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7pvNIWMyFBzmeL9EcH58g8",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BoratedWater": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7unkqShg3WHoE9WWDhuPJE",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BoratedWaterInjectionSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#BoratedWaterInjectionSystem",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BurstOfRuptureDisc": {
+      "@id": "https://w3id.org/emmo/domain/neo#RGNf2JfOQS4CiKraFgzrIc",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "BypassValve": {
+      "@id": "https://w3id.org/emmo/domain/neo#RB8FKmPNbcy1ViUT2RE8alB",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "CirculatingWaterPump": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8RC4XINR1dcZ29MVHcvtI2",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "CommonModeFailureEvents": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8uIjbM4VtJ8beM5k0lze7B",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "CommonSpentFuelBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#RMiSxLtLOMDcYH1jWDJO1b",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ComponentFailure": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDdFdbRqtigD5ry1nrSpxkb",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ContainmentAtmosphericMonitoringSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9Iwkpvro1luxgrYOcKzuPX",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ContainmentBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#R0ZnwwPdidaBfZOg6tgZJr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ContaminationMeasurement": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8yJFxRXki6jB3lgKxV6thW",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ContinuosInjection": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9Q7QurACY7OmMRPPPbDU7J",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ControlOfDeviations": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDqGoUzaBPNiIDtLS6qlo3t",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ControlRod": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDTfhSry7c6TzIENETvIs1U",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ControlRodDriveSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCDLrZ9KyXAspBK0GpRfHxG",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ControlRodGroup": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7KAfaev0soZNlAXHICHSJd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ControlRodInsertion": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBwST6x27zdyWBgBunjc2Q9",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Controlling": {
+      "@id": "https://w3id.org/emmo/domain/neo#R80RaxHVqr4QPiv8ASxXxi3",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "CoreMeltdown": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDi09Rm801Kr3SGc3oyRzVc",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DCOperationalPowerSource": {
+      "@id": "https://w3id.org/emmo/domain/neo#RRVTDj2E9x5cjit7EQ9Dkx",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Damage": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7s6BZ18NYlgydAQozd7POd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DefenceinDepthProcedures": {
+      "@id": "https://w3id.org/emmo/domain/neo#RtdecAtZ9C9xUJNtjefY4D",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Degradation": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBq5QrucFPH0MIg2wnaVaMD",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DesignBasisAccident": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8XKJXm7vS0D4Y1OEvOkXde",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Destruction": {
+      "@id": "https://w3id.org/emmo/domain/neo#RRcoLavbFREtzVcprEzyrY",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DieselGenerator": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCh38CRTgX4tnzCoB8auwPC",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DieselGeneratorBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCV3rrs00sLryJLTlXR60QN",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DryCaskStorageBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDv6FAzzuS81VzIfTO1Wkef",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "DryWell": {
+      "@id": "https://w3id.org/emmo/domain/neo#RZtNAG3BL7lDm8L77EbEBd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ECCSOperation": {
+      "@id": "https://w3id.org/emmo/domain/neo#R71VApFUw4RxU2SFxCwNxMd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Earthquake": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCcdLHL2BqdRJQkmiKL4MDW",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ElectricityGrid": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDLYlpbjx3Rhwa0uGxFNWzC",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "EmergencyManagement": {
+      "@id": "https://w3id.org/emmo/domain/neo#Rryk3Z5XNZ11ZiiLuT5M8Q",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "EmergencyManagementOrganization": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7MjWOBoCnDd3BD1IBHjlRe",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "EmergencyOperationProcedures": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7fkBdyMeKQvQzm3yRgM2iz",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "EmergencyResponseCentres": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCZ2I1XktaR3DBBEbLjHwOz",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "EnergyEfficiencyServiceCompany": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7ASmNcKrlRjzYHkUz3vfQT",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Event": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDP6jdP3MdBK59hhoDGY0Vw",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Explosion": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBq9x5WmblYOc4D7eFlfpdJ",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FastInducedFission": {
+      "@id": "https://w3id.org/emmo/domain/neo#R70ALPF758Xyidhnwjti86x",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FastNeutron": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDS0g8UekSMDWjEgBp6z2sP",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FeedwaterPump": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDA28A6LQxSBpe6UXyS1BwW",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FireEngine": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBeV8ftYy9jGBHA6rECN3Gx",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FireProtectionSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDDFiZC2RFaE7RrTNF0CrtA",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FireProtectionWaterInjectionPort": {
+      "@id": "https://w3id.org/emmo/domain/neo#RvsRWyrgBeZBDE8PCeQpFd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FissionProduct": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDGsX7GTlCOL8Jlk3fXBK7U",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FluidInjectionSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#WaterInjectionSystem",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FuelAssembly": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCzybo2ACvDW8XnRRQcoQTg",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FuelElement": {
+      "@id": "https://w3id.org/emmo/domain/neo#RNNqkJui2M9zYKvBkz3iQ",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "FullFaceMask": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7e7zmzKt5Jl3O9HFQImLAV",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "GasRelease": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDGBzCkWozL4RpG1CuIzwPi",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Generator": {
+      "@id": "https://w3id.org/emmo/domain/neo#RoO35j2Hgqm540PRLDF9Jy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "HPCIOperation": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7t1vs1VKDAzHkcQsFbt9JC",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "HazardousNuclearEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9TI5UbsBXnAYSIi17pJARr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "HeadVentNozzle": {
+      "@id": "https://w3id.org/emmo/domain/neo#RG2TvkBghAiQkHQc4GNU8e",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "HighPressureCoolantInjectionSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBHWfELWZVXyLNJa8MflI25",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Hydrogen": {
+      "@id": "https://w3id.org/emmo/domain/neo#Rld2UEpLG7yzdQrBtq6RPL",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "InjectedFluid": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8KlSYQnSKI6PoJZNIdhwNI",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "InjectionSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBzruvoEUI9hIHVtX34kGJu",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "IntentionalProcess": {
+      "@id": "https://w3id.org/emmo/domain/neo#R79WXwPF5ZWjRPArxbbVAgU",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "IntermittentInjection": {
+      "@id": "https://w3id.org/emmo/domain/neo#RrfuHy45DxsWTOKgkP9TFG",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "IrregularInjection": {
+      "@id": "https://w3id.org/emmo/domain/neo#RRPYBSdeHQObrzQD5UT74I",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "IsolationCondenserSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7twPwtQmmXFTKrDWM3POCD",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "IsolationCondenserTank": {
+      "@id": "https://w3id.org/emmo/domain/neo#R86VrLeGdKN00eQd0A9HjPc",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LightWaterReactor": {
+      "@id": "https://w3id.org/emmo/domain/neo#REnnyld9FmnAjLpeDyUsnv",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LossOfAllACPower": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDN44xs0tgwZS1p11BPMMKr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LossOfCoolantAccident": {
+      "@id": "https://w3id.org/emmo/domain/neo#R75fZKWD5XTzNF0Lht4vvWr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LossOfDCPower": {
+      "@id": "https://w3id.org/emmo/domain/neo#Rba6gbJ70iyZgFOVY5Z6Vo",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LossOfOffSitePower": {
+      "@id": "https://w3id.org/emmo/domain/neo#RHQniV2VTxSsHQobdf4d6d",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LossOfSeaWaterCooling": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCfqimjBP1uypJVnd32xcTB",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "LowPressureEmergencyCoreCoolingSystems": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7VGQozOvQbYzOvcFQCwv8P",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MainAdminstratorBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBabRZaZUznmBkL7QrHJTkR",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MainControlRoom": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7Jf7CRh5B3US0yNBl08EK7",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MainSteamIsolationValve": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9MK7U9YLf7RtEpfQTDDr1q",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MaintenanceOutage": {
+      "@id": "https://w3id.org/emmo/domain/neo#ReAOaKplsxuu3rxqPb4Jz4",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MakeUpWaterCondensateSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R2eIY10Bw0mNaYfKDcCmDd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ManualControlling": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBr5qtxSEMQ2oYZd1frAYZL",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MaterialInjection": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8MPIXNWSb8RCelrAeGNxMc",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Measurement": {
+      "@id": "https://w3id.org/emmo/domain/neo#R84TLuFmfSZMhgSh0uL0LXk",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Mitigation": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9DvBOiqnlOM3kdfemfLOhd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MobileRadiationMonitor": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7bsMx2CiGpSWjcw2VdBxqs",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "MultipleUnitNuclearPowerPlant": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBuKou8LHvh6qFQkn5YcvzK",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPActivationProduct": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7QpMP9Mf1mRrRVeMT7UcIX",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPBarrier": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9fLBLIc534UvSEEJ2pDkuM",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPDecommissioning": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCNShAJHX3mIvlEif02qYJZ",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPNormalOperation": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDpEA8qdRk99FAT0xSGZgGS",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPOperationManagement": {
+      "@id": "https://w3id.org/emmo/domain/neo#RyLZ508FsJKMTIHvSNuJZk",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPOperatorError": {
+      "@id": "https://w3id.org/emmo/domain/neo#R99rf4ECHdvdIhjRSeggwHm",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPPowerLoss": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBBzyqSEv3bIRXZvqAVCF4x",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPProtection": {
+      "@id": "https://w3id.org/emmo/domain/neo#R83A2MMCcbIwrdyWy2Q6clL",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPRefueling": {
+      "@id": "https://w3id.org/emmo/domain/neo#RTywWKZwkjxu5ChUU9jvyq",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPShutdown": {
+      "@id": "https://w3id.org/emmo/domain/neo#R1DAH32q3UDTp3GZGqe5Re",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPStartUpPhase": {
+      "@id": "https://w3id.org/emmo/domain/neo#R80L6MpJJVkL4hoNB7thCRV",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NPPUnintendedEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#RLEjSGGgoWOVMGjQsskCsb",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NaturalDisaster": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8baDZRwKkBRaeQKFoM4Z4N",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NaturalEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8lgbjRv5CeOJ43GygJ143n",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NaturallyRadioactiveMaterial": {
+      "@id": "https://w3id.org/emmo/domain/neo#RbscqwUSgWtKWJZrcgSNr9",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Neutron": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBfqFRty5Hp4V4caVtEvWdD",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NeutronDetection": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBA8h87iH1lIFBwAyDriYiS",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NeutronInducedFission": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7Z0T126p23eNAE1CkhAPXZ",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearAccidentFinalEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#RvJRwvUJjnFg7pvJ4yXd69",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearAccidentInitialEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8sjiaUqifg1oq1iJBb45A6",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearAccidentInitiatingEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBtkzbuLn6g0vdtDU3mijH0",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearAccidentIntermediateEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#RZ7eQ19CTPh8iKBmvqWp16",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearActivation": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBJevCDiVa5kURep7JQX4ti",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearChainReaction": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7tsY17A1s9DZ7gbZrjbVt6",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearDomainObject": {
+      "@id": "https://w3id.org/emmo/domain/neo#NuclearEnergyObject",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearElasticScattering": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8nenqdCSaU473TbSbvjjvz",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearEnergyProcess": {
+      "@id": "https://w3id.org/emmo/domain/neo#NuclearEnergyProcess",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearEnergyRole": {
+      "@id": "https://w3id.org/emmo/domain/neo#NuclearEnergyRole",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearFission": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9ZCvqvWWCWSwBxX7K82iwL",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearFuel": {
+      "@id": "https://w3id.org/emmo/domain/neo#RPURhpVoxOOYoC2J28Rgfd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearInelasticScattering": {
+      "@id": "https://w3id.org/emmo/domain/neo#R1bLylxOI5EPBIWCiqLVQv",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearIsland": {
+      "@id": "https://w3id.org/emmo/domain/neo#RiaJiI8PAvV7grwixkMCcr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearPlantAOO": {
+      "@id": "https://w3id.org/emmo/domain/neo#R98XsS8Lh28DOd8LW80vc2w",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearPlantAccident": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCP7vIugzt8V7rXL11buOZH",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearPlantWorker": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDZtzLsQmngV2BtJvmS5pbg",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearPowerPlant": {
+      "@id": "https://w3id.org/emmo/domain/neo#R0N27qMQzeRjM0vSOeAvUT",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearPowerPlantBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8hTHDGsCdkEbILOuzUhlEr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearPowerPlantUnit": {
+      "@id": "https://w3id.org/emmo/domain/neo#RRKk7nTYd2pj3LFUG4j9yj",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearReaction": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9p0u8Gh9Tup5P416Wl32S7",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearReactor": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBW32C4x3sn1YahVG7uYVun",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearReactorMaintanance": {
+      "@id": "https://w3id.org/emmo/domain/neo#R94o7o1nZqxzHLLqTyhHY08",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearSevereAccident": {
+      "@id": "https://w3id.org/emmo/domain/neo#RdPoUW04SB1jvKPJcXoVCW",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "NuclearSpentFuel": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7lNdF3mOkJN1rq1wQCfwG3",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Nuclear\ufeffFreshFuel": {
+      "@id": "https://w3id.org/emmo/domain/neo#Ra61ijkU0v73woMBs0urSn",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ObjectFailure": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7oHlh8OgEkyG3XXGpiYlC5",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Operation": {
+      "@id": "https://w3id.org/emmo/domain/neo#RlYMwSSvmqekLRLzmf5IzV",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PipePlantValve": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBsAUchYFBwAtcVUeFr8EFq",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PlantFloodingAccident": {
+      "@id": "https://w3id.org/emmo/domain/neo#RG42cv992jX3Deeh35WKwu",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PlantTurbine": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7NYEyrtAsNuF6n0QNOFmHm",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PostulateMultipleFaiulureEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#R78r8gHpSEIS6CD3QqneUoR",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PostulatedAccident": {
+      "@id": "https://w3id.org/emmo/domain/neo#RapiFOXlLXIKxdiWW4ljdc",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PostulatedInitiatingEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#RRxSYO9r2FD1rHmRPugfob",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PostulatedSingleEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#RaEj4uH02jwi8e78Nr9PvH",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PowerSupplySystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7hYLnBucjQ8XgAj5RsQvpF",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PowerTurbine": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDCVLkjId3erZ4ajIA6nHzM",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PressureMeasurement": {
+      "@id": "https://w3id.org/emmo/domain/neo#RxnLc7O29Jiy2Z0qg7iTh6",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PressureReliefValve": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDM3Wmp5f6fMXTDpEK3Dmsx",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PrimaryContainmentVentilation": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8FmlobZiHsCZi4CHKxgtMg",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PrimaryContainmentVessel": {
+      "@id": "https://w3id.org/emmo/domain/neo#R85FFwLPHIursWfa6K6sKK9",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ProtectiveGear": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCsCw5Imj0XgbP0uOlzcQNe",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ProtectiveSeparation": {
+      "@id": "https://w3id.org/emmo/domain/neo#R2sZehPfJJ1VHSqzgnHkJX",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "PublicAddressSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RaKxhZBSqtO6ceVm10Ca6Y",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RCICOperation": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCEdHiyMqhUSNg53tLciXxW",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RCICTurbine": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8SUtkHvWQxLIC7oGi7FZGx",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RHROperation": {
+      "@id": "https://w3id.org/emmo/domain/neo#RB5vIXZFuMYcHWSzNAPjPtF",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RadiactiveMaterialByOccurence": {
+      "@id": "https://w3id.org/emmo/domain/neo#RadiactiveMaterialByOccurence",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RadiationExposureReduction": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8Jjvo3bjpE389mPpX0uOxQ",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RadiationMeasurements": {
+      "@id": "https://w3id.org/emmo/domain/neo#Rtq4tb3S29hdhJZtzFB2Bg",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RadioactiveDischarging": {
+      "@id": "https://w3id.org/emmo/domain/neo#RgAy137nXA9FNxJLdXeh2G",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RadioactiveMaterial": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9PjB5mvpVfreaI0pbTQFj6",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RadioactivityAssessment": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBv35jM3VSFKKxtWNVyDILw",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RadiologicalContamination": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8ym94st1azekRHdt3ayDq5",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Radionuclide": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9BGIwbHOtd3ACG5ZuCdHJP",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorBuildingContents": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDoeQzvUClmOY7fNhDvK0L1",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorContainmentSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCPFRkyBbFadwcQUuWavdPl",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorCoolant": {
+      "@id": "https://w3id.org/emmo/domain/neo#RJmt9cNm88D71RlMOkJ6WM",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorCore": {
+      "@id": "https://w3id.org/emmo/domain/neo#RyMmVkVf9zClluOSgfr1Rh",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorCoreEnergyProduction": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBU28e2pgiTqsaTCPWnAJ6y",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorCoreIsolationCoolingSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9j7jE0NWQS6xBqDD8iJRbf",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorCoreMaterial": {
+      "@id": "https://w3id.org/emmo/domain/neo#RtX7ESf673Z9eYoseycPyl",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorMitigationCoolingSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBp2yVTrXRyb55JnYdvAGux",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorMitigationSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#Rw4mCgviqd6HTitZEzST6w",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorNuclearModerator": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8qKVAw3v5SZK2O6Y8cyDEr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorPressureVessel": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCRVu2hmIevYnx0eZzyJEPs",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorPreventiveSystems": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7gZLWyPCimwGhHTueSRPhd",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorProtectionSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R6dO6yatvM1kcW0Iuf8Z0R",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReactorShieldCoolingSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7qSTtjQZPRR80bVjivshI8",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RecirculationPumps": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8MGsTLlqoWXKEU5FfQd71X",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RegularInjection": {
+      "@id": "https://w3id.org/emmo/domain/neo#RC5Uc3vBrAsYC8gCNkTsLH",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ReleaseConfinement": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCembrpB4dbduwWjlJOBBMK",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RemoteControlling": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8O2O7mng5QSpkSaLJGAPbi",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Replacement": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDqxw9842TBP5U24ILrY1bb",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ResidualHeatRemovalSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBXC5sM9ZUESVnrsgaqxqxy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "RuleRegulation": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8rcf1IQoRtZq8YkEpiByPn",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SCRAM": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9aF6fIPWPEzkHdmnDKNorP",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SafetyCriticalEquipment": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBnyfPxRohc9STM4mfSMMFq",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SafetyInjection": {
+      "@id": "https://w3id.org/emmo/domain/neo#R76QRzIQVjwDFrNAttIw9RF",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SafetySensors": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7i2YiNCalwlsxcsL7AR3VF",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SafetySystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7Ss5qBF98KBgXN3rhg0rEl",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SeaWater": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8HV58d46m6thaiYmxePBRu",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SeaWaterCoolingSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RvBQlxDEMRtFxiHtMstrYY",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SeaWaterPump": {
+      "@id": "https://w3id.org/emmo/domain/neo#REwjatmwMA4xgNq0mpx6LO",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SeismicallyIsolatedBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCPsVMpkrs5EqK8G9HKv71m",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SevereAccidentManagement": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8PAMnGRP5NOBTguHsOmRSl",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ShelterInPlace": {
+      "@id": "https://w3id.org/emmo/domain/neo#RSvx83QCmkRfOzQUtOkIeS",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SingleFailureEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9OmYzkYNkqi6kwcE7kNZkF",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SingleUnitNuclearPowerPlant": {
+      "@id": "https://w3id.org/emmo/domain/neo#Rff5M43GHvSXYByyfZSSyk",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SpentFuelPool": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDh3zL6vQwm8NRNsC9Eo3Sa",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SpontaneousNuclearFission": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDT2hV6YibqdGN2HMXay4hK",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SprayInjection": {
+      "@id": "https://w3id.org/emmo/domain/neo#RC1aeRG1szxYdt4kTKUUOvO",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "StandbyGasTreatmentSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RBimLTlArOY8mxOSFe6qiEZ",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "StandbyLiquidControlSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RB8nGLKVMobwZ43LOnPJsjS",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SteamCondenser": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9zZ4RQWyUSCDicHqv3X2B8",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "StorageBattery": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8zYURIM0mP33CaMTE6iACV",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "StructureFailure": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9LQGc8WSd4vzQtq1aNhNEq",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SuppliedMaterial": {
+      "@id": "https://w3id.org/emmo/domain/neo#InjectedMaterial",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SuppressionChamber": {
+      "@id": "https://w3id.org/emmo/domain/neo#RY81DSQhpDKzGrzvuAjU5m",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Switching": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCJhKs4unBpoZD0uMgxsvJh",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SwitchingOff": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCuTNyDF6kWFazFqJVIvww9",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SwitchingOn": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCY8ddT8JW7G3WicejAxkmn",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SystemClosing": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8bUZpp1yY81qmfgGNH0TyF",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SystemFailure": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCJyL3ZfDUXJeZ2m8EwYQO9",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SystemOpening": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9Hn7TrsF0nNCCTri5RWDXP",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "SystemStarting": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDuDSbKh236WI6rqMad7Ar4",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ThermalInducedFission": {
+      "@id": "https://w3id.org/emmo/domain/neo#R81QzLfYKssKKQ25a1Ibyv7",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ThermalNeutron": {
+      "@id": "https://w3id.org/emmo/domain/neo#R9s3bSmQntRAaUAzg5iKhyy",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "ThermalProtectionSystem": {
+      "@id": "https://w3id.org/emmo/domain/neo#RCAHezyl4VRbtyt3dbnxBUb",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TokyoElectricPowerCompany": {
+      "@id": "https://w3id.org/emmo/domain/neo#RnTowd9AGtNiJRicoarsyr",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "Tsunami": {
+      "@id": "https://w3id.org/emmo/domain/neo#RvstZtdRQckXTqUl1UK5Is",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TurbineBuilding": {
+      "@id": "https://w3id.org/emmo/domain/neo#R8CzBJHXymJx05c6sDhbspt",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TurbineBuildingContents": {
+      "@id": "https://w3id.org/emmo/domain/neo#R89Yy2V18LstH4xGXyNb9XN",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "TurbineValve": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDTtg7PlU70nX1AN6XHiAwK",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "UltimateHeatSink": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7uMg3wtcrU3GAUhIRZUQ8m",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "UnintendedEvent": {
+      "@id": "https://w3id.org/emmo/domain/neo#R7pKuzitkkIAgc5NxDlqfH4",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    },
+    "WetWell": {
+      "@id": "https://w3id.org/emmo/domain/neo#RDNjoQuhLLxChWFzUtzeUrj",
+      "@type": "http://www.w3.org/2002/07/owl#Class"
+    }
+  }
+}
